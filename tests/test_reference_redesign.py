@@ -32,3 +32,28 @@ def test_island_alternative_does_not_change_other_sectors():
     assert environmental_review(fields,cover,bench,candidate,"ISLAND_COAST","ISLAND")[0]
     with pytest.raises(ValueError):
         environmental_review(fields,cover,bench,candidate,"ISLAND_COAST","NORTH")
+
+
+def test_expansion_keeps_all_wrs_rows_only_for_passes_with_urban_support():
+    from types import SimpleNamespace
+
+    from pipeline.reference_expansion import _pilot_selection
+
+    land = np.array([True, False])
+    context = SimpleNamespace(sectors=lambda: {"NORTH": land}, vector=lambda mask: mask)
+    original = [
+        {"pass_id": "selected", "scenes": ["urban_row"]},
+        {"pass_id": "excluded", "scenes": ["without_urban_support"]},
+    ]
+    expanded = [
+        {"pass_id": "selected", "scenes": ["urban_row", "expanded_rural_row"]},
+        {"pass_id": "excluded", "scenes": ["without_urban_support"]},
+        {"pass_id": "rural_only", "scenes": ["rural_without_urban_passage"]},
+    ]
+    period = SimpleNamespace(
+        passes=original,
+        valid=lambda scenario: np.array([[True, True], [False, True]]),
+    )
+    selected = _pilot_selection(context, land, period, expanded)
+    assert [entry["pass_id"] for entry in selected["NORTH", "PRIMARY"]] == ["selected"]
+    assert selected["NORTH", "PRIMARY"][0]["scenes"] == ["urban_row", "expanded_rural_row"]
