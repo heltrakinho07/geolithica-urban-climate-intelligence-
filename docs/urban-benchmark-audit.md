@@ -1,0 +1,10 @@
+# Stage 10a — urban benchmark audit
+Run after stage 09 on the same local archives:
+`python -m pipeline.urban_benchmark_audit`
+
+The original 2021 WorldCover centre-cell class and 2025 Dynamic World evidence intersection yielded only three urban target cells on KaNyaka. This audit retains that mask as LEGACY, compares 10%, 20%, 50% classified built fractions derived from WorldCover 2021 and Dynamic World June–August 2025 separately, and compares their intersections. DW fine cells require >=3 observations and >=30% frequency of built label with probability >=0.6. A coarse cell requires >=90% fine-cell support. Class fractions are not measured imperviousness; the years differ. Review satellite imagery and independent land-cover labels before adopting a target. Do not select thresholds based on LST or maximum paired coverage.
+
+Tests of 2025 fixed target geometry in earlier years measure retrospective observational support only, not historical urban extent. The stage 09 rural masks remain unchanged; overlap with revised targets invalidates that comparison. Pilot reporting flags require at least 100 supported urban cells, >=50% of target cells with >=3 unique dates, >=3 paired dates and >=2 rural blocks. These proposed screening values are exploratory, not universal scientific validity criteria or approval. A small-area contrast can be reported separately with its scope and uncertainty. Existing scenario thresholds and rural admission rules are retained.
+
+Outputs in results/stage10a/ include inventory by district and sector, paired support across all six sampled years, map, masks and provenance. No SUHI products or approval file are generated. Expanded reference stability and environmental matching are stage 10b and remain pending. The local stage 09 expansion corrections reported by the researcher must be committed independently; this module does not overwrite that script.
+Sources: https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v200 and https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1
