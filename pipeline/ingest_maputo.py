@@ -1,7 +1,7 @@
 """Ingest the reviewed user-supplied municipal boundary file without simplifying geometry."""
 import argparse, hashlib, json
 from pathlib import Path
-from shapely.geometry import shape
+from shapely.geometry import shape, mapping
 from shapely.ops import transform, unary_union
 from pyproj import Transformer
 
@@ -27,10 +27,21 @@ def ingest(source,target):
         geoms.append(m);areas[k]=m.area/1e6
         item={"type":"Feature","properties":{"district_id":k,"district_name":NAMES.get(k,""),"source_name":p["Distrito"],"province":"Maputo Cidade"},"geometry":f["geometry"]}
         (districts if k in NAMES else unassigned).append(item)
+    airport=unassigned[0]
+    for d in districts:
+        k=d["properties"]["district_id"]
+        d["properties"]["source_ids"]=[k]
+        if k=="1104":
+            merged=unary_union([shape(d["geometry"]),shape(airport["geometry"])])
+            if not merged.is_valid:raise ValueError("Invalid merged airport geometry")
+            d["geometry"]=mapping(merged)
+            d["properties"]["source_ids"]=[k,"11"]
+            d["properties"]["airport_assignment"]="analytical_user_directed_unverified"
+    areas["1104"]+=areas["11"]
     out=Path(target);out.mkdir(parents=True,exist_ok=True)
-    for name,fs in [("maputo.geojson",districts),("unassigned.geojson",unassigned)]:
+    for name,fs in [("maputo.geojson",districts),("airport.geojson",unassigned)]:
         (out/name).write_text(json.dumps({"type":"FeatureCollection","features":fs},ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-    report={"source_sha256":digest,"area_km2":areas,"districts_total_km2":sum(areas[k] for k in NAMES),"total_km2":unary_union(geoms).area/1e6,"source_vintage":None,"source_license":None,"unassigned_excluded":True,"geometry_simplified":False}
+    report={"source_sha256":digest,"area_km2":areas,"districts_total_km2":sum(areas[k] for k in NAMES),"total_km2":unary_union(geoms).area/1e6,"source_vintage":None,"source_license":None,"airport_assigned_to":"1104","airport_assignment_status":"User-directed analytical convention; official jurisdiction unverified","geometry_simplified":False}
     (out/"boundary_report.json").write_text(json.dumps(report,indent=2))
     print(json.dumps(report,indent=2))
 if __name__=="__main__":
