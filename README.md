@@ -64,6 +64,10 @@ scientific approval bound to the reviewed mask hashes. See the
 [validation methodology](docs/validation-methods.md) for the datasets,
 selection rules, output definitions and approval record.
 
+## Stage 09 — Availability-first reference redesign
+
+Run [09_rural_reference_redesign.ipynb](notebooks/09_rural_reference_redesign.ipynb) or `python -m pipeline.reference_redesign` after notebooks 03, 05, 06 and 07. See [the redesign methodology](docs/reference-redesign.md). The optional expanded search is `python -m pipeline.reference_expansion`. Stage 09 writes separate unapproved products under results/stage09; stage 08 stays gated.
+
 Use the virtual environment's Python for each command below.
 
 - Pilot export preview. `python -m pipeline.export --year 2025 --season warm`
