@@ -1,12 +1,76 @@
 # GeoClimate Urban | GEOLÍTHICA
-GEO-RDI-2027-001 — Integrating GeoAI and WebGIS for Urban Heat Island Monitoring and Climate-Resilient Planning in Maputo, Mozambique.
-Research period 2015–2026; target MSCC 2027. No empirical findings yet.
 
-## Quick start
-Python 3.11+: create a virtual environment and install `pip install -r requirements.txt`. Copy config/study.example.json to config/study.json. Convert verified boundaries using `python -m pipeline.boundaries path/to/boundaries.shp data/validation/maputo.geojson` (select Maputo features beforehand). Supply separately reviewed rural reference GeoJSON. Record provenance in data/metadata. Set boundary_reviewed only after review and provide your Earth Engine Cloud project. Authenticate with `earthengine authenticate`.
-- Pilot: `python -m pipeline.export --year 2025 --season warm`. Add `--submit` to start Drive exports. Inspect pilot then use `--all --submit` to process 24 seasons. Download TIFF/CSV files into data/raw.
-- Analysis: `python -m pipeline.analyze`
-- GeoAI: `python -m pipeline.model`
-- WebGIS: `python -m pipeline.publish` then `uvicorn backend.main:app --reload`; open http://127.0.0.1:8000.
-- Tests: `python -m pytest`.
-See docs/data-contract.md, research/protocol.md and research/manuscript.md. This is a starter implementation, not a validated research result. Public repository: do not upload credentials, proprietary source data or confidential findings. GeoMoz integration awaits API and licence review. No licence for code reuse has yet been selected.
+GEO-RDI-2027-001 — Integrating GeoAI and WebGIS for Urban Heat Island Monitoring and Climate-Resilient Planning in Maputo, Mozambique.
+
+Research period 2015–2026. Target MSCC 2027.
+
+## Python and Jupyter on Windows
+
+Run these commands in PowerShell from the repository root. Select the **GeoClimate Urban** kernel when opening the notebooks in VS Code or JupyterLab.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-notebooks.txt
+.\.venv\Scripts\python.exe -m ipykernel install --user --name geoclimate --display-name "GeoClimate Urban"
+.\.venv\Scripts\earthengine.exe authenticate --auth_mode=localhost
+```
+
+Authenticate with a Google account that can read the Maputo districts table and use the Cloud project configured in [study.example.json](config/study.example.json). The [Earth Engine authentication guide](https://developers.google.com/earth-engine/guides/auth) describes project registration and API access. For command-line processing without Jupyter, install `requirements.txt`.
+
+## Resultados publicados
+
+Consulte o [índice de resultados experimentais](docs/resultados-2025/README.md) para os
+relatórios científicos, tabelas, mapas, inventários e máscaras rurais provisórias.
+Os notebooks 01–08 e os manifestos documentam como os resultados foram produzidos.
+O piloto SUHI 2025 aguarda uma referência rural utilizável e aprovação científica.
+
+## Maputo pilot
+
+1. Run [01_study_area.ipynb](notebooks/01_study_area.ipynb) to check the district count, area, fields and boundaries of the Maputo table.
+2. Run [02_landsat_quality_control.ipynb](notebooks/02_landsat_quality_control.ipynb) for the January–March 2025 pilot. It reports per-scene cumulative pixel coverage, writes a CSV under `results/` and maps valid observation counts. Use `season = "cool"` for June–August and `landsat8_only = True` for the sensor sensitivity check.
+3. Copy `config/study.example.json` to `config/study.json`. Review and record the study boundaries using [the Maputo setup guide](docs/maputo-setup.md). Supply a separately reviewed rural reference geometry at `reference` before running the seasonal LST/SUHI export. Set `boundary_reviewed` after documenting the review.
+
+## 2025 mask, season and reference experiments
+
+Run these notebooks in order using the **GeoClimate Urban** kernel. They use
+the Python Earth Engine API and the Maputo districts asset.
+
+1. [03_qa_sensitivity_analysis.ipynb](notebooks/03_qa_sensitivity_analysis.ipynb)
+   runs 60 settings per season. It writes `results/qa_sensitivity_2025.csv`,
+   coverage by district, the scene inventory, ST_QA distributions and matched pixel tables.
+2. [04_seasonal_comparison.ipynb](notebooks/04_seasonal_comparison.ipynb)
+   compares January–March with June–August in Landsat 8/9 on aligned rasters,
+   with administrative and eligible-land denominators.
+3. [05_rural_reference_selection.ipynb](notebooks/05_rural_reference_selection.ipynb)
+   screens the 5–30 km belt and maps candidate footprints for scientific review.
+   The screen does not set the production rural reference.
+
+The processing notebooks reuse the existing local experiment outputs on re-run.
+Set `reprocessar = True` in notebook 03 or 05 to recompute with Earth Engine.
+See the [methodology](docs/experiment-methods-2025.md) for definitions, sources and
+limitations. Keep run products and Earth Engine credentials local. Review coverage,
+matched-pixel results and rural candidates before authorizing historical processing.
+
+## Rural review and thermal robustness
+
+Run [06_rural_reference_validation.ipynb](notebooks/06_rural_reference_validation.ipynb)
+and [07_temporal_qa_validation.ipynb](notebooks/07_temporal_qa_validation.ipynb)
+after the 2025 baseline. The 125 original blocks feed an auditable fixed-mask
+screen, simultaneous-passage coverage and six-year seasonal QA tests. Review
+the [published rural validation report](docs/resultados-2025/relatorio_validacao_rural.md), the candidate tables and the review map.
+
+[08_suhi_pilot_2025.ipynb](notebooks/08_suhi_pilot_2025.ipynb) requires explicit
+scientific approval bound to the reviewed mask hashes. See the
+[validation methodology](docs/validation-methods.md) for the datasets,
+selection rules, output definitions and approval record.
+
+Use the virtual environment's Python for each command below.
+
+- Pilot export preview. `python -m pipeline.export --year 2025 --season warm`
+- Drive pilot export. Add `--submit` to the pilot command after reviewing the reference and scientific parameters. Store the downloaded TIFF/CSV outputs in `data/raw/`.
+- Analysis. `python -m pipeline.analyze`
+- GeoAI. `python -m pipeline.model`
+- WebGIS. Run `python -m pipeline.publish`, then `uvicorn backend.main:app --reload` and open [the local site](http://127.0.0.1:8000).
+- Tests. `python -m pytest`
+
+See the [data contract](docs/data-contract.md), [scientific protocol](research/protocol.md) and [manuscript](research/manuscript.md). The public repository contains the processing code and derived experimental results. Keep credentials, proprietary source data and confidential findings local. GeoMoz integration awaits API and licence review. A code reuse licence is pending.

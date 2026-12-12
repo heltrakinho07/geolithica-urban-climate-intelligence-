@@ -1,0 +1,148 @@
+{
+  "created_utc": "2026-12-12T15:46:49.477426+00:00",
+  "python": "3.12.10",
+  "versions": {
+    "earthengine-api": "1.7.56",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.1",
+    "shapely": "2.2.0",
+    "rasterio": "1.5.2",
+    "scipy": "1.18.1"
+  },
+  "project": "geoprocessamento-426809",
+  "districts_asset": "projects/geoprocessamento-426809/assets/maputo_districts",
+  "source_sha256": {
+    "pipeline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pipeline/analyze.py": "7893662e5ee7e499666f0497531cf41c0851c339c7044a9a373ee004acc09798",
+    "pipeline/boundaries.py": "16caed6c8fd75f3941915ae3c48d22629b58e4f7be776a55739513cb5481eceb",
+    "pipeline/common.py": "f7482d07b22aacda050919716e354cde274725958c9f463967311a22bbda2218",
+    "pipeline/district_stats.py": "a15362fc3d01692cad7935338307b2ec50818b950ea8c82f2ec6079bc7e9bbf4",
+    "pipeline/environment.py": "052f24569ec1d874e8132295084b78f70196517c62c6e75ef541aaf1ba38df5f",
+    "pipeline/experiment.py": "adeebba86788979e2b29ce45931c55ef225c2fc2467c1d3aeee5b6947fa5f2a6",
+    "pipeline/experiment_figures.py": "6e0cf4a8623cdf37b93d94ae6f7459737b817d447490e4e575c5967d78b773fa",
+    "pipeline/experiment_grid.py": "8492f34ff5408b921a2b7a1d91a5c41cda9c14951b29208a524e5198749cbbdf",
+    "pipeline/export.py": "edd2621c90adc4943966324d7243d0f502e4b1d3b671df6458e4feca72fcfd68",
+    "pipeline/ingest_maputo.py": "9d2711a73dbc8bb8833e6b5481ad291b9917796f19550525d3606e6cfbc1a630",
+    "pipeline/landsat.py": "d51803ae5e43c7c10bd8890fe4ded77e52e4405700566eff7d489edb00ccbcec",
+    "pipeline/model.py": "1534392c7416bc337602557bf5eb6de990c2b638e681444a5fbfe0c5c1009393",
+    "pipeline/publish.py": "03ab80ed83fe9395e92095d7a6ff0f688d6f4b02bf7e083002d736511d6f034c",
+    "pipeline/qa_sensitivity.py": "078c271920d55b9313ac9cf7ed6f937b9b68a5f36ee6ccd7813385631a94f9eb",
+    "pipeline/reference_evidence.py": "2fa2095660955c5e2d6c98aa7b9ae2f9d8218c56f6cd3ffa4df695f6e3b58b05",
+    "pipeline/reference_validation.py": "87604da095e8d378d3f05af4e87a211d55ca9413fb24f212d591e1b45925d30e",
+    "pipeline/rural_reference.py": "cb64970ef84df174ad6c98ebead81d43f9cc1986f62662794aa4d6a541329b1c",
+    "pipeline/seasonal.py": "32e7a867fb5bfa31733e9bdca633ef6dc2ea547cae2c75ab494c4c665c027e0d",
+    "pipeline/study.py": "ce81e23388a8e9bb0eb09276639b12e7d652bb6ca976be1f9e930617b58acd15",
+    "pipeline/suhi_pilot.py": "e3c5cd90dad6a89d9004be9f923e3bfa5d02b96a835b9f697b49c1a40ce41abc",
+    "pipeline/temporal_validation.py": "0a0a6a3b92f51436dd64ae5a398f6cf4a5075a5d43ef5e96bcf385bbeba72ce0",
+    "pipeline/thermal_passages.py": "8f7f7e3c01d3e39c8c603bb7431da0c2a735123bc9536b2b7295522c972b14a4",
+    "pipeline/validation_grid.py": "a7b8c0ef104b6ea4c67deb0c9f299bf2d84ceb36e59e8fa8443cfd71a879d17b"
+  },
+  "grid": {
+    "crs": "EPSG:32736",
+    "scale": 100,
+    "west": 443900,
+    "north": 7168000,
+    "width": 557,
+    "height": 820
+  },
+  "min_fixed_pixels": 25,
+  "min_fixed_fraction": 0.5,
+  "caliper_margins": {
+    "elevation_m": 30,
+    "slope_deg": 4,
+    "coast_km": 3,
+    "river_km": 4,
+    "ndmi_s2": 0.1
+  },
+  "minimum_rural_pass_fraction": 0.3,
+  "minimum_urban_pass_fraction": 0.05,
+  "sector_district_ids": {
+    "NORTH": [
+      1101,
+      1102,
+      1103,
+      1104,
+      1105
+    ],
+    "SOUTH": [
+      1106
+    ],
+    "ISLAND": [
+      1107
+    ]
+  },
+  "south_partition_northing_m": 7126000,
+  "fixed_mask_sha256": "a73a994baa5d0f2717affa5c7ae67ef892d38c0f659d62dc437fe8a0599912c3",
+  "fixed_grid_sha256": "326fbeeb48ac7c1cbda88492d1cf4ec423c26596617e8ff69280d5f41002795a",
+  "evidence_manifest_sha256": "41421473114eaf0ce11d02236576305a17e7bdcd7d3a0452d4e081c89b4de1cb",
+  "candidate_input_sha256": "efcfe8adbc19a327b92e037981373fd59fb334d8377baef029b1709814ca316f",
+  "sets": {
+    "REF_GLOBAL": {
+      "status": "provisional",
+      "pixels": 325,
+      "area_km2": 3.25,
+      "thermal_review_2025": "no_native_lst_2025",
+      "max_simultaneous_passages_2025": 0,
+      "blocks": 7,
+      "reason": ""
+    },
+    "REF_NORTH": {
+      "status": "provisional",
+      "pixels": 50,
+      "area_km2": 0.5,
+      "thermal_review_2025": "below_protocol_minimum_rural_cells",
+      "max_simultaneous_passages_2025": 0,
+      "blocks": 1,
+      "reason": ""
+    },
+    "REF_SOUTH": {
+      "status": "provisional",
+      "pixels": 275,
+      "area_km2": 2.75,
+      "thermal_review_2025": "no_native_lst_2025",
+      "max_simultaneous_passages_2025": 0,
+      "blocks": 6,
+      "reason": ""
+    },
+    "REF_ISLAND": {
+      "status": "unavailable",
+      "pixels": 0,
+      "area_km2": 0.0,
+      "thermal_review_2025": "unavailable",
+      "max_simultaneous_passages_2025": 0,
+      "blocks": 0,
+      "reason": "No comparable fixed cells under the current criteria."
+    },
+    "REF_NATURAL": {
+      "status": "provisional",
+      "pixels": 325,
+      "area_km2": 3.25,
+      "thermal_review_2025": "no_native_lst_2025",
+      "max_simultaneous_passages_2025": 0,
+      "blocks": 7,
+      "reason": ""
+    },
+    "REF_AGRICULTURAL": {
+      "status": "unavailable",
+      "pixels": 0,
+      "area_km2": 0.0,
+      "thermal_review_2025": "unavailable",
+      "max_simultaneous_passages_2025": 0,
+      "blocks": 0,
+      "reason": "No comparable fixed cells under the current criteria."
+    }
+  },
+  "candidate_counts": {
+    "NORTH": 1,
+    "SOUTH": 75,
+    "ISLAND": 49
+  },
+  "matched_counts": {
+    "NORTH": 1,
+    "SOUTH": 6,
+    "ISLAND": 0
+  },
+  "approved": false
+}

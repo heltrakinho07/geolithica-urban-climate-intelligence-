@@ -1,5 +1,6 @@
 {
-  "project": "YOUR_EE_CLOUD_PROJECT",
+  "project": "geoprocessamento-426809",
+  "aoi_asset": "projects/geoprocessamento-426809/assets/maputo_districts",
   "aoi": "data/validation/maputo.geojson",
   "reference": "data/validation/reference.geojson",
   "boundary_reviewed": false,

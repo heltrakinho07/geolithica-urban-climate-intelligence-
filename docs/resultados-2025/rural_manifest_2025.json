@@ -1,0 +1,119 @@
+{
+  "created_utc": "2026-12-12T15:17:21.882056+00:00",
+  "python": "3.12.10",
+  "versions": {
+    "earthengine-api": "1.7.56",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.1",
+    "shapely": "2.2.0"
+  },
+  "project": "geoprocessamento-426809",
+  "districts_asset": "projects/geoprocessamento-426809/assets/maputo_districts",
+  "source_sha256": {
+    "pipeline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pipeline/analyze.py": "7893662e5ee7e499666f0497531cf41c0851c339c7044a9a373ee004acc09798",
+    "pipeline/boundaries.py": "16caed6c8fd75f3941915ae3c48d22629b58e4f7be776a55739513cb5481eceb",
+    "pipeline/common.py": "f7482d07b22aacda050919716e354cde274725958c9f463967311a22bbda2218",
+    "pipeline/district_stats.py": "a15362fc3d01692cad7935338307b2ec50818b950ea8c82f2ec6079bc7e9bbf4",
+    "pipeline/environment.py": "052f24569ec1d874e8132295084b78f70196517c62c6e75ef541aaf1ba38df5f",
+    "pipeline/experiment.py": "adeebba86788979e2b29ce45931c55ef225c2fc2467c1d3aeee5b6947fa5f2a6",
+    "pipeline/experiment_figures.py": "6e0cf4a8623cdf37b93d94ae6f7459737b817d447490e4e575c5967d78b773fa",
+    "pipeline/experiment_grid.py": "8492f34ff5408b921a2b7a1d91a5c41cda9c14951b29208a524e5198749cbbdf",
+    "pipeline/export.py": "edd2621c90adc4943966324d7243d0f502e4b1d3b671df6458e4feca72fcfd68",
+    "pipeline/ingest_maputo.py": "9d2711a73dbc8bb8833e6b5481ad291b9917796f19550525d3606e6cfbc1a630",
+    "pipeline/landsat.py": "d51803ae5e43c7c10bd8890fe4ded77e52e4405700566eff7d489edb00ccbcec",
+    "pipeline/model.py": "1534392c7416bc337602557bf5eb6de990c2b638e681444a5fbfe0c5c1009393",
+    "pipeline/publish.py": "03ab80ed83fe9395e92095d7a6ff0f688d6f4b02bf7e083002d736511d6f034c",
+    "pipeline/qa_sensitivity.py": "078c271920d55b9313ac9cf7ed6f937b9b68a5f36ee6ccd7813385631a94f9eb",
+    "pipeline/rural_reference.py": "cb64970ef84df174ad6c98ebead81d43f9cc1986f62662794aa4d6a541329b1c",
+    "pipeline/seasonal.py": "32e7a867fb5bfa31733e9bdca633ef6dc2ea547cae2c75ab494c4c665c027e0d",
+    "pipeline/study.py": "ce81e23388a8e9bb0eb09276639b12e7d652bb6ca976be1f9e930617b58acd15"
+  },
+  "grid": {
+    "crs": "EPSG:32736",
+    "scale": 100,
+    "west": 413900,
+    "north": 7174700,
+    "width": 1157,
+    "height": 910
+  },
+  "buffer_m": [
+    5000,
+    30000
+  ],
+  "landsat_collection": "LANDSAT/LC08/C02/T1_L2",
+  "optical_early_years": [
+    2018,
+    2020
+  ],
+  "optical_recent_years": [
+    2023,
+    2025
+  ],
+  "optical_months": [
+    6,
+    7,
+    8
+  ],
+  "worldcover": [
+    "ESA/WorldCover/v100",
+    "ESA/WorldCover/v200"
+  ],
+  "eligible_classes": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "water": "JRC/GSW1_4/GlobalSurfaceWater",
+  "dem": "USGS/SRTMGL1_003",
+  "coast": {
+    "source": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_coastline.zip",
+    "sha256": "bfa04cdbcbef07ef90dfca1dabb48062eca29900a113df0f389303e255484017",
+    "scale_note": "Generalized coastline; coast distance is a comparative proxy.",
+    "dataset": "Natural Earth 1:10m coastline",
+    "archive_version": "5.0.0-pre9"
+  },
+  "min_clear_per_window": 3,
+  "max_abs_index_change": 0.15,
+  "environmental_ranges": {
+    "elevation_m": {
+      "p05": 6.0,
+      "p95": 68.0,
+      "min": -44.0,
+      "max": 118.0
+    },
+    "coast_km": {
+      "p05": 0.20088846385478973,
+      "p95": 9.125376272201539,
+      "min": 0,
+      "max": 14.125376272201539
+    },
+    "NDMI_recent": {
+      "p05": -0.08347230255603791,
+      "p95": 0.5511997371912003,
+      "min": -0.13347230255603793,
+      "max": 0.6011997371912003
+    }
+  },
+  "benchmark_pixels": 2372,
+  "environmental_margins": {
+    "elevation_m": 50.0,
+    "coast_km": 5.0,
+    "NDMI_recent": 0.05
+  },
+  "block_m": 1000,
+  "min_qualified_block_pixels": 50,
+  "pixels_by_stage": {
+    "ring": 687176,
+    "landcover_and_water": 59477,
+    "optical_observations": 59477,
+    "optical_stability_and_dem": 52399,
+    "environmental_limits": 20122,
+    "minimum_block_area": 8452
+  },
+  "candidate_count": 125,
+  "rural_reference_adopted": false
+}
