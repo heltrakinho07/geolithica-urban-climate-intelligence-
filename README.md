@@ -21,7 +21,7 @@ Authenticate with a Google account that can read the Maputo districts table and 
 
 Consulte o [índice de resultados experimentais](docs/resultados-2025/README.md) para os
 relatórios científicos, tabelas, mapas, inventários e máscaras rurais provisórias.
-Os notebooks 01–08 e os manifestos documentam como os resultados foram produzidos.
+Os notebooks 01–09 e os manifestos documentam como os resultados foram produzidos.
 O piloto SUHI 2025 aguarda uma referência rural utilizável e aprovação científica.
 
 ## Maputo pilot

@@ -12,6 +12,27 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | Robustez temporal | [Cobertura e bandas nativas](temporal_qa_validation.csv) · [Suporte comum](temporal_qa_common_support.csv) · [Janelas temporais comparáveis](temporal_qa_2025_matched_windows.csv) · [Mapa de lacunas](temporal_qa_gap_map.png) |
 | Proveniência | [Inventário Landsat 2025](landsat_scenes_2025.csv) · [Inventário térmico dos seis anos](temporal_landsat_scene_inventory.csv) · [Manifesto QA](qa_manifest_2025.json) · [Manifesto rural](rural_reference_validation_manifest.json) · [Manifesto temporal](temporal_qa_manifest.json) |
 
+## Reformulação rural e auditoria urbana
+
+| Etapa | Resultados |
+|---|---|
+| 09 · Reformulação rural | [Relatório](stage09/relatorio_reformulacao_rural.md) · [Concordância ASTER/Landsat](stage09/aster_landsat_gap_agreement.csv) · [Alternativas](stage09/rural_reference_alternative_sets.csv) · [Mapa](stage09/rural_reference_redesign_map.png) · [Manifesto](stage09/redesign_manifest.json) |
+| 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
+| 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
+
+A prospecção de 2 a 50 km identificou 1 140,47 km² de células distintas na união dos
+sectores e cenários. A validação histórica e a comparação ambiental da área
+expandida integram a etapa 10B.
+
+A etapa 10A avaliou dez variantes da máscara urbana. Em KaNyaka, Dynamic World
+2025 a 10% identificou 132 células urbanas. Em junho–agosto de 2025, as duas
+alternativas externas costeiras tiveram 112 células com suporte em nove datas
+no cenário B, correspondendo a 84,85% do alvo. Os cenários principal e A tiveram
+11 e 52 células com suporte, respectivamente. Em KaTembe, o contraste interno
+com a mesma variante passou a triagem no cenário principal, com 2 526 de
+2 995 células e 15 datas. Os limiares são experimentais e a aprovação científica
+continua pendente.
+
 Para reproduzir a análise, execute os [notebooks](../../notebooks/) pela ordem registada no [README do projecto](../../README.md). Os manifestos referem-se às execuções originais e podem indicar arquivos de trabalho locais. Essas matrizes, caches e credenciais são geradas no ambiente de execução. Os limites administrativos de origem exigem acesso ao Asset do projecto e revisão da sua proveniência. [Metadados dos limites](../../data/metadata/maputo-boundaries.md)
 
 As fontes incluem USGS/NASA Landsat e SRTM, ESA WorldCover, Copernicus Sentinel-2, WRI/Google Dynamic World, JRC Global Surface Water, WWF HydroSHEDS e Natural Earth. Os identificadores, versões, atribuições e limitações estão nos [métodos de 2025](../experiment-methods-2025.md) e nos [métodos de validação](../validation-methods.md).

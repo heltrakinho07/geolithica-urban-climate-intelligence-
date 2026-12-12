@@ -1,0 +1,70 @@
+{
+  "grid": {
+    "crs": "EPSG:32736",
+    "scale": 100,
+    "west": 443900,
+    "north": 7168000,
+    "width": 557,
+    "height": 820
+  },
+  "evidence_sha256": "e2de8e67157a58d8dc0a864b42227632c1209228e11f30dd7d86e72b3556112c",
+  "aster": "NASA/ASTER_GED/AG100_003",
+  "aster_emissivity_scale": 0.001,
+  "aster_plausibility_range": [
+    0.6,
+    1
+  ],
+  "selection_pilot": [
+    2025,
+    "cool"
+  ],
+  "years": [
+    2015,
+    2018,
+    2021,
+    2023,
+    2025,
+    2026
+  ],
+  "scenarios": {
+    "PRIMARY": [
+      3,
+      1.0,
+      3
+    ],
+    "A": [
+      5,
+      1.0,
+      3
+    ],
+    "B": [
+      5,
+      0.5,
+      3
+    ]
+  },
+  "min_native_years": 4,
+  "min_paired": 3,
+  "min_reference_cells": 100,
+  "min_reference_fraction": 0.5,
+  "min_urban_fraction": 0.05,
+  "variants": {
+    "STRICT": [
+      "elevation_m",
+      "slope_deg",
+      "coast_km",
+      "river_km",
+      "ndmi_s2"
+    ],
+    "ISLAND_COAST": [
+      "elevation_m",
+      "slope_deg",
+      "coast_km",
+      "ndmi_s2"
+    ]
+  },
+  "approved": false,
+  "mask_sha256": "ed20d4cd503619413ec6716aa6bee804e18ee6b0c361910bc6020858d424876d",
+  "source_footprint": "existing 125 blocks and municipal cells; expanded search separate",
+  "selection_uses_absolute_lst": false
+}

@@ -40,5 +40,4 @@ não são consumidos automaticamente pelo notebook 08. Após revisão científic
 necessário adaptar o contrato de aprovação e o cálculo SUHI ao conjunto e sector
 aprovados, preservando a distinção entre contraste interno e externo.
 Não iniciar a série integral nem preencher lacunas. LCZ e exposição marítima detalhada
-continuam como investigações complementares. Os resultados da etapa 09 são locais
-até revisão de qualidade e licença de redistribuição.
+continuam como investigações complementares. A [edição publicada da etapa 09](resultados-2025/stage09/relatorio_reformulacao_rural.md) reúne o relatório e os resultados derivados.
