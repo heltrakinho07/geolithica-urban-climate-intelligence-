@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env*
+config/study.json
+data/raw/*
+data/validation/*
+results/*
+web/data/*
+!**/.gitkeep

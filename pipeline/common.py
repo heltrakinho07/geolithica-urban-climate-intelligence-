@@ -1,0 +1,3 @@
+BANDS=["LST","SUHI","NDVI","NDBI","NDWI","ELEV","OBS_COUNT","LST_QA"]
+FEATURES=["NDVI","NDBI","NDWI","ELEV"]
+SEASONS={"warm":(1,4),"cool":(6,9)}

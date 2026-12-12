@@ -1,0 +1,1 @@
+Record source, license, vintage, CRS, attributes and validation of study/reference boundaries; imagery IDs, dates, cloud masks, export task IDs, checksums and processing parameters. Do not publish restricted data.

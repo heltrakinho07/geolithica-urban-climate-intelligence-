@@ -1,0 +1,13 @@
+{
+  "project": "YOUR_EE_CLOUD_PROJECT",
+  "aoi": "data/validation/maputo.geojson",
+  "reference": "data/validation/reference.geojson",
+  "boundary_reviewed": false,
+  "scale": 100,
+  "crs": "EPSG:32736",
+  "min_observations": 3,
+  "min_reference_pixels": 100,
+  "min_reference_coverage": 0.5,
+  "seed": 42,
+  "samples": 6000
+}
