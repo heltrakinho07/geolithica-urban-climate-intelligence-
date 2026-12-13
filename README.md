@@ -24,6 +24,10 @@ relatórios científicos, tabelas, mapas, inventários e máscaras rurais provis
 Os notebooks 01–09 e os manifestos documentam como os resultados foram produzidos.
 O piloto SUHI 2025 aguarda uma referência rural utilizável e aprovação científica.
 
+**Etapa 12D** · [Morfologia e regressão espacial](docs/resultados-2025/stage12d/relatorio_12d.md) · [Mapas](docs/resultados-2025/stage12d/errors.png) · [Intervalos de ganho](docs/resultados-2025/stage12d/gain.png) · [Notebook](notebooks/12d_spatial_drivers.ipynb)
+
+Em 2024, a vizinhança de 500 m reduziu o erro médio absoluto em 0,005 °C no norte e aumentou-o em 0,042 °C em KaTembe. Mantemos a regressão linear como referência experimental. A cobertura costeira no norte foi de apenas 12,0%.
+
 **Etapa 12C** · [Transferência espacial e estabilidade temporal](docs/resultados-2025/stage12c/relatorio_12c.md) · [Mapas](docs/resultados-2025/stage12c/maps.png) · [Notebook](notebooks/12c_spatial_transfer.ipynb)
 
 Treinámos modelos em KaTembe e avaliámos 2022 e 2026 em KaTembe e no norte continental. Os erros persistem em zonas semelhantes. A avaliação é retrospectiva e limitada às células observadas.

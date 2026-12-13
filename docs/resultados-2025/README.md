@@ -20,6 +20,12 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Morfologia urbana, ambiente e regressão espacial · Etapa 12D
+
+[Relatório](stage12d/relatorio_12d.md) · [Protocolo](../spatial-drivers-protocol.md) · [Decisão](stage12d/decision.csv) · [Métricas](stage12d/scores.csv) · [Mapa de erros](stage12d/errors.png) · [Incerteza](stage12d/gain.png) · [Auditoria costeira](stage12d/subsets.csv)
+
+O candidato espacial falhou os critérios de substituição nos dois sectores. Os três GeoTIFF representam desvios térmicos nas células observadas em Junho–Agosto.
+
 ## Transferência espacial e estabilidade temporal · Etapa 12C
 
 [Parecer](stage12c/relatorio_12c.md) · [Protocolo](../transfer-protocol.md) · [Mapas](stage12c/maps.png) · [Diagnósticos](stage12c/diagnostics.png) · [Métricas](stage12c/scores.csv) · [GeoTIFF de 2022](stage12c/surface_2022.tif) · [GeoTIFF de 2026](stage12c/surface_2026.tif)

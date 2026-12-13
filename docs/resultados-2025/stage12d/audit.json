@@ -1,0 +1,7 @@
+{
+  "influence.csv": "9eb9ed2f44766b390d8a5f8172308cc0c51f1a50bd38102fc1112e4ecdc4ad66",
+  "within_fold.csv": "0dc6e2588e1a9132bbc71e8111ecc323ad1fc65b9a6fef836aa1e75c9b965ccf",
+  "subsets.csv": "27f34050baf973a06d30d364047825b585fd339aba070ebe6e5d68339b100268",
+  "supplement.json": "6214bdf4c812c29fbc869cfd5060ca4402fa8ba0a85eb888189222ddc4dc54ad",
+  "pipeline/spatial_audit.py": "85b8ad85547960ee49f9f1a815a7a515e6f4928448927f72cf6d84b41b33d48f"
+}
