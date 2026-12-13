@@ -20,6 +20,12 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Parecer científico · Etapa 11A
+
+[Revisão de KaTembe](stage11a/parecer_cientifico.md) · [Distribuição ambiental](stage11a/environmental_support.png) · [Inspecção Sentinel-2](stage11a/sentinel_review.png) · [Correspondência simultânea](stage11a/joint_support.csv)
+
+A cobertura térmica de 81,24% da época fresca de 2025 foi reproduzida. A comparabilidade ambiental depende da definição de proximidade à água e da origem da grelha. A recomendação é conservar os sete blocos para investigação e suspender a adopção como referência externa.
+
 ## Validação da expansão rural · Etapa 10B
 
 [Relatório de decisão](stage10b/relatorio_referencias_externas.md) · [Mapa](stage10b/expanded_review_map.png) · [Blocos](stage10b/expanded_block_review.csv) · [Suporte por época](stage10b/expanded_paired_support.csv) · [Contribuição dos agrupamentos](stage10b/cluster_support_2025.csv) · [Métodos](../expanded-validation.md)

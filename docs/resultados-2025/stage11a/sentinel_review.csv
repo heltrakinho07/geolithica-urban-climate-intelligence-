@@ -1,0 +1,7 @@
+group,season,cells_100m,pixels_20m,pixels_3dates,median_clear_dates,scl_water_once,scl_water_repeated
+A,warm,170,4250,4250,11.0,0,0
+A,cool,170,4250,4250,26.0,0,0
+B,warm,63,1575,1575,17.0,0,0
+B,cool,63,1575,1575,27.0,0,0
+C,warm,33,825,825,6.0,0,0
+C,cool,33,825,825,13.0,0,0

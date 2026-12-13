@@ -72,6 +72,10 @@ Run [09_rural_reference_redesign.ipynb](notebooks/09_rural_reference_redesign.ip
 
 [Stage 10A](docs/urban-benchmark-audit.md) compares ten built-area targets. The [stage 10B workflow](docs/expanded-validation.md) checks the 2–50 km expansion for optical stability, environmental similarity and simultaneous QA support across six sampled years. Use the [review notebook](notebooks/10b_expanded_reference_validation.ipynb) after running the Python modules. The data checks do not authorize SUHI or full historical processing.
 
+## Stage 11A — Scientific review
+
+The [KaTembe review](docs/resultados-2025/stage11a/parecer_cientifico.md) reproduces paired coverage and tests environmental overlap, grid sensitivity and seasonal optical evidence. The provisional external baseline remains unapproved. Run `python -m pipeline.scientific_audit` with the original local stage 10B inputs and Earth Engine access.
+
 ## Other project commands
 
 Use the virtual environment's Python for each command below.
