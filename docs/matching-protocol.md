@@ -1,0 +1,27 @@
+# Etapa 11B · Protocolo da avaliação ambiental em Maputo
+
+GEO-RDI-2027-001 · 13 de Dezembro de 2026
+
+## Pergunta e separação dos dados
+
+Há células urbanas com observações válidas em três datas da mesma época e com pelo menos dois possíveis parceiros rurais, ambientalmente próximos e geograficamente separados, na mesma passagem? A quantidade estimada é a proporção do alvo fixo com este suporte. Não se estimam temperaturas ou SUHII.
+
+Este plano foi escrito após a auditoria 11A e a triagem geográfica preliminar, antes de consultar a qualidade térmica de 2024. A reserva aplica-se às bandas térmicas de 2024, Janeiro–Março e Junho–Agosto. Imagens ópticas do próprio ano e de anos posteriores informam a estabilidade retrospectiva. O alvo urbano representa 2025. Não é uma previsão nem validação temporal inteiramente independente.
+
+## Desenho anterior à consulta térmica
+
+1. Usar EPSG:32736 a 100 m e o rectângulo da expansão. Reconstituir toda a faixa externa de 2 a 50 km da construção LEGACY. Não utilizar a máscara de disponibilidade de 2025, ASTER ou LST. Usar DW2025_10 em cada sector, sem remover do denominador alvos difíceis de emparelhar. Descrever a composição por LCZ de 2018, sem atribuir exactidão histórica a essa comparação.
+2. Exigir concordância das classes 10, 20, 30 ou 40 em WorldCover 2020/2021, a triagem fina da etapa 09 incluindo exclusão de água JRC, pelo menos 300 m de afastamento de construção mapeada e LCZ_Filter 11–14. Excluir células sem relevo ou hidrografia, e empates de distância aos sectores. Usar o sector terrestre mais próximo por célula.
+3. Separar água larga e braços estreitos usando a água permanente WorldCover 2021 a 100 m ligada ao oceano por oito vizinhos, com semente em E 506 km, N 7 130 km. Adoptar uma abertura morfológica de aproximadamente 1 km de raio. Dividir a água larga em baía e oceano com uma linha aproximada sobre as penínsulas e a boca da baía, documentada em pipeline/matching_domain.py. É uma aproximação cartográfica da exposição, sem informação directa sobre o vento. A distância aos rios mapeados é adicional.
+4. Dois centros podem formar par quando partilham o lado mais próximo (baía ou oceano) e diferem até 2 km na distância à água larga, 2 km na distância aos braços estreitos, 4 km na distância à rede fluvial, 4° no declive e 10 m em cada um dos dois produtos de elevação, SRTM e Copernicus GLO-30. As elevações comparam-se dentro de cada produto. Todos os limites devem valer no mesmo par. As margens são experimentais. Não se condiciona a comparação à igualdade de vegetação entre solo urbanizado e campo.
+5. Em Sentinel-1 GRD IW VV/VH a 10 m de resolução nominal, amostrar a grelha de trabalho. Comparar Janeiro–Março e Junho–Agosto de 2023 dentro de cada órbita relativa (6, 72, 79 e 145), ângulos de 30 a 45°, com pelo menos três dias por época. Exigir uma órbita utilizável. Assinalar e excluir sinal simultaneamente inferior a −17 dB VV e −24 dB VH em pelo menos dois dias e 30% dos dias de uma época numa órbita utilizável. São limites de precaução para sinal baixo. Não diagnosticam inundação nem medem humidade do solo. Registar a diferença sazonal de VV.
+6. Aplicar a [estabilidade óptica](validation-methods.md) com os cuidados da [etapa 10B](expanded-validation.md). Agrupar por dia UTC antes dos resumos, ordenar mosaicos por identificador, excluir índices Landsat inválidos antes das medianas e aplicar o veto a composições apoiadas fora do domínio. Exigir concordância e estabilidade ao longo de 2015–2026 apenas nas janelas ópticas. A disponibilidade térmica não intervém na selecção.
+7. Substituir a decisão por quadrículas arbitrárias por vizinhança circular centrada em cada célula. Reter células estáveis com pelo menos 25 estáveis num raio de 500 m e pelo menos metade das candidatas elegíveis nesse raio. Aplicar uma passagem deste filtro. Guardar também o conjunto sem filtro de densidade para diagnóstico. Congelar as máscaras por hash e o código de selecção antes de abrir o ano térmico reservado.
+
+## Critérios de avaliação de 2024
+
+- Principal de 3 K e 1 km, sensibilidades A de 5 K e 1 km e B de 5 K e 0,5 km. Uma passagem por sensor, dia e trajectória. Todas as linhas WRS disponíveis são reunidas. Usar os mesmos critérios nos dois domínios. Sem interpolação.
+- Uma passagem exige 100 células rurais e 50% do conjunto, e 5% do alvo urbano. Verificar também 50% urbano. Um par deve ser válido na mesma passagem. Só depois se contam dias UTC distintos.
+- Relatar cobertura térmica simples, cobertura com um possível parceiro e cobertura com dois parceiros separados por pelo menos 2 km. A separação é um diagnóstico de concentração, sem pressupor independência. Parceiros podem ser reutilizados e variar de uma passagem para outra. As coberturas são limites superiores de viabilidade, não resultados de um estimador ponderado.
+- Para considerar a viabilidade de um piloto sectorial exigir no cenário principal pelo menos 100 células urbanas e 50% do alvo com dois parceiros em três ou mais datas. A elegibilidade de uma época não se transfere a outra. Nenhum cenário alternativo substitui o principal. Remover um dia de cada vez para medir fragilidade. Onde não houver referência ou área mínima distinguir impossibilidade estrutural de perda por QA.
+- Apresentar a sensibilidade ao uso de uma distância de 1 km às águas largas e aos braços, sem ampliar o universo de procura. Nenhum resultado autoriza automaticamente SUHI, uma série histórica completa ou troca da região.

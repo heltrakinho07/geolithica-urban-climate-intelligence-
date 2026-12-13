@@ -1,0 +1,2 @@
+# Keep bytes of the original reports for integrity checks.
+* -text whitespace=cr-at-eol

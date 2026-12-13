@@ -1,0 +1,4 @@
+sector,target_cells,environmental,no_sar,sar_flag,radar_screened,stable,fixed,fixed_area_km2,median_warm_minus_cool_vv_db
+NORTH,12377,46,0,0,46,24,0,0.0,
+SOUTH,2995,4227,0,22,4205,1970,778,7.78,0.3233468532562256
+ISLAND,132,0,0,0,0,0,0,0.0,
