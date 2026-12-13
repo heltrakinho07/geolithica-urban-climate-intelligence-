@@ -20,6 +20,12 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Viabilidade intraurbana · Etapa 12A
+
+[Parecer](stage12a/relatorio_12a.md) · [Protocolo](../intraurban-protocol.md) · [Mapa e contrastes](stage12a/review.png) · [Cobertura](stage12a/coverage.csv) · [Estabilidade](stage12a/robustness.csv) · [Amostra sem rótulos](stage12a/review_sample.csv)
+
+A época fresca em KaTembe oferece dados para investigar a relação entre vegetação e temperatura de superfície. A validação independente do uso do solo e a avaliação da representatividade das zonas densamente construídas permanecem pendentes.
+
 ## Correspondência ambiental · Etapa 11B
 
 [Parecer com a decisão proposta](stage11b/relatorio_11b.md) · [Protocolo](../matching-protocol.md) · [Mapa](stage11b/feasibility.png) · [Cenários](stage11b/feasibility.csv) · [Passagens](stage11b/passages.csv) · [Disponibilidade das bandas](stage11b/native_availability.csv)

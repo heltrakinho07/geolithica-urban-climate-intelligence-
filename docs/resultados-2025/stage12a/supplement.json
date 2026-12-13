@@ -1,0 +1,13 @@
+{
+  "manifest": "d14708781de9ec061e10c1a0c7f73e490f38e3643352578477563ffb83eb5991",
+  "outputs": {
+    "conditional.csv": "79787f2f65bdb01b938aabc5031ea4c5a045c2ded4c8dca9b5e02816344df8c4",
+    "review.png": "b8016356ce8a242eab26dc07bbc056322b870ffb81c5d71b292383bc0b06ce89",
+    "review_sample.csv": "e26ca8eef86fa3489587bea45b253470e4084048de205bf8511da907b8deea28",
+    "sampling_key.csv": "1ad411c54b8fd0bf73c15f8712e0d6dc08cf6017198258d2052cecb5ea95b590"
+  },
+  "source_sha256": {
+    "pipeline/urban_review.py": "84d118830143071d80edc623c13e6e6b0fb6fedae4eb4aa703fd45d7f1f3716d",
+    "pipeline/urban_sample.py": "f4f961f62dbdf3d98e793b11680cc8e595c22980c07a5542e00c2e1b0ad5c2d5"
+  }
+}

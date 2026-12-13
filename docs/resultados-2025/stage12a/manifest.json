@@ -1,0 +1,2720 @@
+{
+  "created_utc": "2026-12-13T18:52:28.731479+00:00",
+  "python": "3.12.10",
+  "versions": {
+    "earthengine-api": "1.7.56",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.1",
+    "shapely": "2.2.0"
+  },
+  "project": "geoprocessamento-426809",
+  "districts_asset": "projects/geoprocessamento-426809/assets/maputo_districts",
+  "source_sha256": {
+    "pipeline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pipeline/analyze.py": "7893662e5ee7e499666f0497531cf41c0851c339c7044a9a373ee004acc09798",
+    "pipeline/boundaries.py": "16caed6c8fd75f3941915ae3c48d22629b58e4f7be776a55739513cb5481eceb",
+    "pipeline/check_matching.py": "73eadb567e739b359e056f31d3b4821c860d6daa2eb06e6cdfe63f5140a93f6e",
+    "pipeline/coastal_exposure.py": "64d3b90475407b3716275c4f09a3ced04d11d6eed8558a4d3381c2f82cdeb23f",
+    "pipeline/common.py": "f7482d07b22aacda050919716e354cde274725958c9f463967311a22bbda2218",
+    "pipeline/district_stats.py": "a15362fc3d01692cad7935338307b2ec50818b950ea8c82f2ec6079bc7e9bbf4",
+    "pipeline/environment.py": "052f24569ec1d874e8132295084b78f70196517c62c6e75ef541aaf1ba38df5f",
+    "pipeline/expanded_evidence.py": "a8e1feddd7fa726b93caea3372f7b05584297fee734264df89eb044092915d78",
+    "pipeline/expanded_native.py": "32f68e40fbd203069683f85078c4206248b4fb28c6b439c8ffc6f49cdef1f68d",
+    "pipeline/expanded_report.py": "921e2bf1d8631df07891e10dc4ae0b622d104de4bc6c9b75bd31c091dab1842c",
+    "pipeline/expanded_review.py": "d103dd1e42c7fddf6eefeea0f4c91ca212da24efc0f97ee745aad00aaf87006f",
+    "pipeline/expanded_support.py": "0734b58ce27f7a64f798a69de2f23c5c9d7d178713efe879959b9b9fce506f89",
+    "pipeline/expanded_validation.py": "6aff4f525631b718bf676470a65f7da5ec9394b9b8add2e51e2e7dfa07734f03",
+    "pipeline/experiment.py": "adeebba86788979e2b29ce45931c55ef225c2fc2467c1d3aeee5b6947fa5f2a6",
+    "pipeline/experiment_figures.py": "6e0cf4a8623cdf37b93d94ae6f7459737b817d447490e4e575c5967d78b773fa",
+    "pipeline/experiment_grid.py": "8492f34ff5408b921a2b7a1d91a5c41cda9c14951b29208a524e5198749cbbdf",
+    "pipeline/export.py": "edd2621c90adc4943966324d7243d0f502e4b1d3b671df6458e4feca72fcfd68",
+    "pipeline/ingest_maputo.py": "9d2711a73dbc8bb8833e6b5481ad291b9917796f19550525d3606e6cfbc1a630",
+    "pipeline/intraurban.py": "e633d63c81cf8b169a8076fb7b202b35e21011f1021c31289fdbddcca9d99711",
+    "pipeline/landsat.py": "d51803ae5e43c7c10bd8890fe4ded77e52e4405700566eff7d489edb00ccbcec",
+    "pipeline/matching_attrition.py": "9b68f6ca5e48b524a32845a85833135336bf2249777c443e1ad39785b61c892f",
+    "pipeline/matching_ceiling.py": "034e072fac31997f4e1ae0fe7466a7d13eeb59cb424172312593821d4d0acb04",
+    "pipeline/matching_domain.py": "69b122a3d18bb8d67f27223766626db7208c0f46837626fa3fb8b087e8319d9a",
+    "pipeline/matching_evaluation.py": "f7612349536eaf3221e992a55c808b617dd1dbd287e5c113edf70f0c59089eb2",
+    "pipeline/matching_freeze.py": "1d3d5f4063440ab07dabcd63d64dca6dae33d0f91e63597a06af8abf2fbffc0d",
+    "pipeline/matching_holdout.py": "24aa965c6607a5561e2833001a81cf1448d0e9818e8ba7fc2182507e52c4cbd8",
+    "pipeline/matching_optical.py": "20a8d628f463d6b9172fe7a1f57b911d794a248f7177863b3ec38180cb78c831",
+    "pipeline/matching_pairs.py": "6a8646971ad304dd3ecef7271b6965dc2059e38e74816f7ef66843086f80df1b",
+    "pipeline/matching_sources.py": "ed8e0c2ee41bf0a9cf76bdd6d0fddefb33f4f67f7117c3a824e8cbe44fac0250",
+    "pipeline/model.py": "1534392c7416bc337602557bf5eb6de990c2b638e681444a5fbfe0c5c1009393",
+    "pipeline/publish.py": "03ab80ed83fe9395e92095d7a6ff0f688d6f4b02bf7e083002d736511d6f034c",
+    "pipeline/qa_sensitivity.py": "078c271920d55b9313ac9cf7ed6f937b9b68a5f36ee6ccd7813385631a94f9eb",
+    "pipeline/reference_evidence.py": "2fa2095660955c5e2d6c98aa7b9ae2f9d8218c56f6cd3ffa4df695f6e3b58b05",
+    "pipeline/reference_expansion.py": "cfca006d3bfcaeab805934b6d3f3a9cc74de6cc2db0a2f7a6d46d4e67f676da1",
+    "pipeline/reference_imagery.py": "9dfb5d2528d90fe95651197c87222274e7100a8885beb5ff1f6718c119f28c73",
+    "pipeline/reference_redesign.py": "1c8b3b10db6e0d31ae66310eb29cea1ea48fe70a1ecde0d66b546f02cc4788e6",
+    "pipeline/reference_stress.py": "9bdaa5877ac45cfe779a5d30c9e8421dabad2358fd3e228935cdaa273662c0f5",
+    "pipeline/reference_validation.py": "87604da095e8d378d3f05af4e87a211d55ca9413fb24f212d591e1b45925d30e",
+    "pipeline/rural_reference.py": "cb64970ef84df174ad6c98ebead81d43f9cc1986f62662794aa4d6a541329b1c",
+    "pipeline/scientific_audit.py": "717da46a88cd9764f557cd1e0b778a586a7102316aecadeaf9d465a9949d2d80",
+    "pipeline/seasonal.py": "32e7a867fb5bfa31733e9bdca633ef6dc2ea547cae2c75ab494c4c665c027e0d",
+    "pipeline/study.py": "ce81e23388a8e9bb0eb09276639b12e7d652bb6ca976be1f9e930617b58acd15",
+    "pipeline/suhi_pilot.py": "e3c5cd90dad6a89d9004be9f923e3bfa5d02b96a835b9f697b49c1a40ce41abc",
+    "pipeline/temporal_validation.py": "805646912dcfb97cce8d1a3d6ed943cfc377d79ef93ea28ec6fdd4e09b616223",
+    "pipeline/thermal_passages.py": "8f7f7e3c01d3e39c8c603bb7431da0c2a735123bc9536b2b7295522c972b14a4",
+    "pipeline/urban_benchmark_audit.py": "ed4026d210ec3cebd49c3c97ff6f5a56f67ccde4f1579988902895b255539ec7",
+    "pipeline/urban_checks.py": "c061ecb40cd247ebd68492c603ea4494adfe29c138db2ff0fe9adf0c99d11493",
+    "pipeline/urban_contrasts.py": "a3b6c405c40cdf09c54d021d17c7a2b6d71ec5fd5b420c8893df4be3e5fc13ef",
+    "pipeline/urban_sources.py": "5d1f455ec3106952b83fed2d46de1d28c32861ed42cc18e9fe70910df8f2e2ae",
+    "pipeline/validation_grid.py": "a7b8c0ef104b6ea4c67deb0c9f299bf2d84ceb36e59e8fa8443cfd71a879d17b"
+  },
+  "grid": {
+    "crs": "EPSG:32736",
+    "scale": 100,
+    "west": 443900,
+    "north": 7168000,
+    "width": 557,
+    "height": 820
+  },
+  "land_cells": 32946,
+  "qa": {
+    "PRIMARY": [
+      3,
+      1.0,
+      3
+    ],
+    "A": [
+      5,
+      1.0,
+      3
+    ],
+    "B": [
+      5,
+      0.5,
+      3
+    ]
+  },
+  "optical": {
+    "buildings": {
+      "source": "GOOGLE/Research/open-buildings/v3/polygons",
+      "thresholds": [
+        0.75,
+        0.9
+      ],
+      "grid": {
+        "crs": "EPSG:32736",
+        "scale": 100,
+        "west": 443900,
+        "north": 7168000,
+        "width": 557,
+        "height": 820
+      },
+      "sha256": "7538b43aa594421d5c762b7745ad35d7ea6649235d9e9f6da1a67c0671b7312b",
+      "source_hash": "5d1f455ec3106952b83fed2d46de1d28c32861ed42cc18e9fe70910df8f2e2ae"
+    },
+    "dw": {
+      "source": "GOOGLE/DYNAMICWORLD/V1",
+      "ids": [
+        "20250601T073619_20250601T080139_T36JVS",
+        "20250603T072641_20250603T075320_T36JVR",
+        "20250603T072641_20250603T075320_T36JVS",
+        "20250606T073631_20250606T080257_T36JVR",
+        "20250606T073631_20250606T080257_T36JVS",
+        "20250608T072619_20250608T075216_T36JVR",
+        "20250608T072619_20250608T075216_T36JVS",
+        "20250611T073609_20250611T080423_T36JVR",
+        "20250611T073609_20250611T080423_T36JVS",
+        "20250613T072631_20250613T075319_T36JVR",
+        "20250613T072631_20250613T075319_T36JVS",
+        "20250618T072619_20250618T075100_T36JVR",
+        "20250618T072619_20250618T075100_T36JVS",
+        "20250618T074021_20250618T080336_T36JVR",
+        "20250618T074021_20250618T080336_T36JVS",
+        "20250621T073619_20250621T080035_T36JVR",
+        "20250621T073619_20250621T080035_T36JVS",
+        "20250625T073031_20250625T074632_T36JVR",
+        "20250625T073031_20250625T074632_T36JVS",
+        "20250626T073631_20250626T080427_T36JVR",
+        "20250626T073631_20250626T080427_T36JVS",
+        "20250628T072619_20250628T075219_T36JVR",
+        "20250628T072619_20250628T075219_T36JVS",
+        "20250701T073619_20250701T080420_T36JVR",
+        "20250701T073619_20250701T080420_T36JVS",
+        "20250703T072641_20250703T074910_T36JVR",
+        "20250703T072641_20250703T074910_T36JVS",
+        "20250706T073641_20250706T080433_T36JVR",
+        "20250706T073641_20250706T080433_T36JVS",
+        "20250708T072619_20250708T075336_T36JVR",
+        "20250708T072619_20250708T075336_T36JVS",
+        "20250708T074031_20250708T075922_T36JVR",
+        "20250708T074031_20250708T075922_T36JVS",
+        "20250711T073619_20250711T080204_T36JVR",
+        "20250711T073619_20250711T080204_T36JVS",
+        "20250715T073031_20250715T075320_T36JVR",
+        "20250715T073031_20250715T075320_T36JVS",
+        "20250716T073641_20250716T080347_T36JVR",
+        "20250716T073641_20250716T080347_T36JVS",
+        "20250718T072619_20250718T075454_T36JVR",
+        "20250718T072619_20250718T075454_T36JVS",
+        "20250721T073619_20250721T080206_T36JVR",
+        "20250721T073619_20250721T080206_T36JVS",
+        "20250723T072641_20250723T075214_T36JVR",
+        "20250726T073641_20250726T080429_T36JVR",
+        "20250726T073641_20250726T080429_T36JVS",
+        "20250731T073609_20250731T075848_T36JVR",
+        "20250731T073609_20250731T075848_T36JVS",
+        "20250802T072641_20250802T075208_T36JVR",
+        "20250804T073031_20250804T075143_T36JVR",
+        "20250804T073031_20250804T075143_T36JVS",
+        "20250805T073631_20250805T080256_T36JVR",
+        "20250805T073631_20250805T080256_T36JVS",
+        "20250810T073619_20250810T080031_T36JVR",
+        "20250810T073619_20250810T080031_T36JVS",
+        "20250812T072631_20250812T074954_T36JVR",
+        "20250812T072631_20250812T074954_T36JVS",
+        "20250815T073631_20250815T075746_T36JVS",
+        "20250820T073619_20250820T080427_T36JVR",
+        "20250820T073619_20250820T080427_T36JVS",
+        "20250822T072631_20250822T075211_T36JVR",
+        "20250822T072631_20250822T075211_T36JVS",
+        "20250824T073021_20250824T075022_T36JVR",
+        "20250824T073021_20250824T075022_T36JVS",
+        "20250825T073631_20250825T080422_T36JVS",
+        "20250827T072619_20250827T075218_T36JVS",
+        "20250830T073619_20250830T080049_T36JVR",
+        "20250830T073619_20250830T080049_T36JVS"
+      ],
+      "grid": {
+        "crs": "EPSG:32736",
+        "scale": 100,
+        "west": 443900,
+        "north": 7168000,
+        "width": 557,
+        "height": 820
+      },
+      "sha256": "8ff725a31b648b6f5cf95f0850b1e53a24963a96e1ba5fd54e13d41671f59ab3",
+      "source_hash": "5d1f455ec3106952b83fed2d46de1d28c32861ed42cc18e9fe70910df8f2e2ae"
+    },
+    "s2": {
+      "source": "COPERNICUS/S2_SR_HARMONIZED",
+      "ids": [
+        "20250601T073619_20250601T080139_T36JVR",
+        "20250601T073619_20250601T080139_T36JVS",
+        "20250603T072641_20250603T075320_T36JVR",
+        "20250603T072641_20250603T075320_T36JVS",
+        "20250605T073031_20250605T075318_T36JVR",
+        "20250605T073031_20250605T075318_T36JVS",
+        "20250606T073631_20250606T080257_T36JVR",
+        "20250606T073631_20250606T080257_T36JVS",
+        "20250608T072619_20250608T075216_T36JVR",
+        "20250608T072619_20250608T075216_T36JVS",
+        "20250611T073609_20250611T080423_T36JVR",
+        "20250611T073609_20250611T080423_T36JVS",
+        "20250613T072631_20250613T075319_T36JVR",
+        "20250613T072631_20250613T075319_T36JVS",
+        "20250616T073631_20250616T080256_T36JVR",
+        "20250616T073631_20250616T080256_T36JVS",
+        "20250618T072619_20250618T075100_T36JVR",
+        "20250618T072619_20250618T075100_T36JVS",
+        "20250618T074021_20250618T080336_T36JVR",
+        "20250618T074021_20250618T080336_T36JVS",
+        "20250621T073619_20250621T080035_T36JVR",
+        "20250621T073619_20250621T080035_T36JVS",
+        "20250625T073031_20250625T074632_T36JVR",
+        "20250625T073031_20250625T074632_T36JVS",
+        "20250626T073631_20250626T080427_T36JVR",
+        "20250626T073631_20250626T080427_T36JVS",
+        "20250628T072619_20250628T075219_T36JVR",
+        "20250628T072619_20250628T075219_T36JVS",
+        "20250701T073619_20250701T080420_T36JVR",
+        "20250701T073619_20250701T080420_T36JVS",
+        "20250703T072641_20250703T074910_T36JVR",
+        "20250703T072641_20250703T074910_T36JVS",
+        "20250706T073641_20250706T080433_T36JVR",
+        "20250706T073641_20250706T080433_T36JVS",
+        "20250708T072619_20250708T075336_T36JVR",
+        "20250708T072619_20250708T075336_T36JVS",
+        "20250708T074031_20250708T075922_T36JVR",
+        "20250708T074031_20250708T075922_T36JVS",
+        "20250711T073619_20250711T080204_T36JVR",
+        "20250711T073619_20250711T080204_T36JVS",
+        "20250713T072641_20250713T075218_T36JVR",
+        "20250713T072641_20250713T075218_T36JVS",
+        "20250715T073031_20250715T075320_T36JVR",
+        "20250715T073031_20250715T075320_T36JVS",
+        "20250716T073641_20250716T080347_T36JVR",
+        "20250716T073641_20250716T080347_T36JVS",
+        "20250718T072619_20250718T075454_T36JVR",
+        "20250718T072619_20250718T075454_T36JVS",
+        "20250721T073619_20250721T080206_T36JVR",
+        "20250721T073619_20250721T080206_T36JVS",
+        "20250723T072641_20250723T075214_T36JVR",
+        "20250723T072641_20250723T075214_T36JVS",
+        "20250726T073641_20250726T080429_T36JVR",
+        "20250726T073641_20250726T080429_T36JVS",
+        "20250728T072619_20250728T075217_T36JVR",
+        "20250728T072619_20250728T075217_T36JVS",
+        "20250728T074031_20250728T080341_T36JVR",
+        "20250728T074031_20250728T080341_T36JVS",
+        "20250731T073609_20250731T075848_T36JVR",
+        "20250731T073609_20250731T075848_T36JVS",
+        "20250802T072641_20250802T075208_T36JVR",
+        "20250802T072641_20250802T075208_T36JVS",
+        "20250804T073031_20250804T075143_T36JVR",
+        "20250804T073031_20250804T075143_T36JVS",
+        "20250805T073631_20250805T080256_T36JVR",
+        "20250805T073631_20250805T080256_T36JVS",
+        "20250807T072619_20250807T075218_T36JVR",
+        "20250807T072619_20250807T075218_T36JVS",
+        "20250810T073619_20250810T080031_T36JVR",
+        "20250810T073619_20250810T080031_T36JVS",
+        "20250812T072631_20250812T074954_T36JVR",
+        "20250812T072631_20250812T074954_T36JVS",
+        "20250815T073631_20250815T075746_T36JVR",
+        "20250815T073631_20250815T075746_T36JVS",
+        "20250817T072619_20250817T075335_T36JVR",
+        "20250817T072619_20250817T075335_T36JVS",
+        "20250817T074021_20250817T080336_T36JVR",
+        "20250817T074021_20250817T080336_T36JVS",
+        "20250820T073619_20250820T080427_T36JVR",
+        "20250820T073619_20250820T080427_T36JVS",
+        "20250822T072631_20250822T075211_T36JVR",
+        "20250824T073021_20250824T075022_T36JVR",
+        "20250824T073021_20250824T075022_T36JVS",
+        "20250825T073631_20250825T080422_T36JVR",
+        "20250825T073631_20250825T080422_T36JVS",
+        "20250827T072619_20250827T075218_T36JVR",
+        "20250827T072619_20250827T075218_T36JVS",
+        "20250830T073619_20250830T080049_T36JVR",
+        "20250830T073619_20250830T080049_T36JVS"
+      ],
+      "grid": {
+        "crs": "EPSG:32736",
+        "scale": 100,
+        "west": 443900,
+        "north": 7168000,
+        "width": 557,
+        "height": 820
+      },
+      "sha256": "8a31f35efe2acb344368c4e45d80c3bd43ebe60e4f854707b9cad3137c034401",
+      "source_hash": "5d1f455ec3106952b83fed2d46de1d28c32861ed42cc18e9fe70910df8f2e2ae"
+    }
+  },
+  "archive": {
+    "2015-warm": {
+      "sha256": "3635b07a87fd480c190b5e3094b1f65cb2068fff4bddd4f86a592c6059e600a6",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2015-01-05_168",
+          "date": "2015-01-05",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168077_20150105_20200910_02_T1",
+            "LC08_L2SP_168078_20150105_20200910_02_T1"
+          ],
+          "l2sp_scenes": 2,
+          "rows": [
+            77,
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-01-14_167",
+          "date": "2015-01-14",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150114_20200910_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-01-21_168",
+          "date": "2015-01-21",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150121_20200910_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-01-30_167",
+          "date": "2015-01-30",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150130_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-02-06_168",
+          "date": "2015-02-06",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150206_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-03-10_168",
+          "date": "2015-03-10",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150310_20200910_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-03-19_167",
+          "date": "2015-03-19",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150319_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-03-26_168",
+          "date": "2015-03-26",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150326_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2015-cool": {
+      "sha256": "b3f1403e1d02cfd131d0646df7680c25f43cc940d30e5eb870c4373c4d1b271a",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2015-06-07_167",
+          "date": "2015-06-07",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150607_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-06-14_168",
+          "date": "2015-06-14",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150614_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-06-23_167",
+          "date": "2015-06-23",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150623_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-06-30_168",
+          "date": "2015-06-30",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150630_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-07-09_167",
+          "date": "2015-07-09",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150709_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-07-16_168",
+          "date": "2015-07-16",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150716_20200909_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-07-25_167",
+          "date": "2015-07-25",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150725_20200908_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-08-01_168",
+          "date": "2015-08-01",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150801_20200908_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-08-10_167",
+          "date": "2015-08-10",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150810_20200908_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-08-17_168",
+          "date": "2015-08-17",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20150817_20200908_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2015-08-26_167",
+          "date": "2015-08-26",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20150826_20200908_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2018-warm": {
+      "sha256": "ebda4861c75b77afdaab9f95389c6f78c3f480018aadecc9422191f6fd26f3ed",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2018-01-06_167",
+          "date": "2018-01-06",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180106_20200902_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-01-13_168",
+          "date": "2018-01-13",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180113_20200902_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-01-22_167",
+          "date": "2018-01-22",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180122_20200902_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-02-14_168",
+          "date": "2018-02-14",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180214_20200902_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-02-23_167",
+          "date": "2018-02-23",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180223_20200902_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-03-02_168",
+          "date": "2018-03-02",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180302_20200902_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-03-11_167",
+          "date": "2018-03-11",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180311_20200901_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-03-18_168",
+          "date": "2018-03-18",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180318_20200901_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-03-27_167",
+          "date": "2018-03-27",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180327_20200901_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2018-cool": {
+      "sha256": "3e801b7a61373f36df6a1fc0879f4e12166ee52ce67c33e64cc461d0efe2c115",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2018-06-06_168",
+          "date": "2018-06-06",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180606_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-06-15_167",
+          "date": "2018-06-15",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180615_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-06-22_168",
+          "date": "2018-06-22",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180622_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-07-01_167",
+          "date": "2018-07-01",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180701_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-07-08_168",
+          "date": "2018-07-08",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180708_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-07-17_167",
+          "date": "2018-07-17",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180717_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-07-24_168",
+          "date": "2018-07-24",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180724_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-08-02_167",
+          "date": "2018-08-02",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20180802_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2018-08-25_168",
+          "date": "2018-08-25",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20180825_20200831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2021-warm": {
+      "sha256": "2e9ef9ba84a4395b50658ae8ff003b5157caf595a314e8be3a98f98801912238",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2021-01-05_168",
+          "date": "2021-01-05",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210105_20210309_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-01-14_167",
+          "date": "2021-01-14",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210114_20210308_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-01-30_167",
+          "date": "2021-01-30",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210130_20210302_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-02-15_167",
+          "date": "2021-02-15",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210215_20210301_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-03-03_167",
+          "date": "2021-03-03",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210303_20210312_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-03-10_168",
+          "date": "2021-03-10",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210310_20210317_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-03-19_167",
+          "date": "2021-03-19",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210319_20210328_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-03-26_168",
+          "date": "2021-03-26",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210326_20210402_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2021-cool": {
+      "sha256": "024ae2eafa176c74405901e2cab23f34e731801ee1f304d39d36a4e597f6e462",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2021-06-07_167",
+          "date": "2021-06-07",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210607_20210615_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-06-14_168",
+          "date": "2021-06-14",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210614_20210622_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-06-23_167",
+          "date": "2021-06-23",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210623_20210630_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-06-30_168",
+          "date": "2021-06-30",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210630_20210708_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-07-09_167",
+          "date": "2021-07-09",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210709_20210713_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-07-16_168",
+          "date": "2021-07-16",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210716_20210721_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-07-25_167",
+          "date": "2021-07-25",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210725_20210803_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-08-01_168",
+          "date": "2021-08-01",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210801_20210810_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-08-17_168",
+          "date": "2021-08-17",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20210817_20210827_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2021-08-26_167",
+          "date": "2021-08-26",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20210826_20210901_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2023-warm": {
+      "sha256": "8b19e27e15d020e01b6977960ce615abf24cecc79c7050012b8cf529247e2add",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_9_2023-01-03_168",
+          "date": "2023-01-03",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230103_20230315_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-01-04_167",
+          "date": "2023-01-04",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230104_20230111_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-01-11_168",
+          "date": "2023-01-11",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230111_20230124_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-01-12_167",
+          "date": "2023-01-12",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230112_20230314_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-01-19_168",
+          "date": "2023-01-19",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230119_20230313_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-01-20_167",
+          "date": "2023-01-20",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230120_20230131_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-01-28_167",
+          "date": "2023-01-28",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230128_20230309_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-02-04_168",
+          "date": "2023-02-04",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230204_20230311_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-02-05_167",
+          "date": "2023-02-05",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230205_20230209_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-02-13_167",
+          "date": "2023-02-13",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230213_20230310_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-02-20_168",
+          "date": "2023-02-20",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230220_20230309_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-02-21_167",
+          "date": "2023-02-21",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230221_20230228_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-02-28_168",
+          "date": "2023-02-28",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230228_20230315_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-03-01_167",
+          "date": "2023-03-01",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230301_20230308_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-03-08_168",
+          "date": "2023-03-08",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230308_20230310_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-03-09_167",
+          "date": "2023-03-09",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230309_20230320_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-03-16_168",
+          "date": "2023-03-16",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230316_20230321_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-03-17_167",
+          "date": "2023-03-17",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230317_20230320_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-03-24_168",
+          "date": "2023-03-24",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230324_20230326_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-03-25_167",
+          "date": "2023-03-25",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230325_20230404_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2023-cool": {
+      "sha256": "a3a4558d5572d133a8bf5e15be6a1777819286e2a2c9643e88a4139c75c5d32f",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2023-06-04_168",
+          "date": "2023-06-04",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230604_20230607_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-06-05_167",
+          "date": "2023-06-05",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230605_20230607_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-06-12_168",
+          "date": "2023-06-12",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230612_20230614_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-06-13_167",
+          "date": "2023-06-13",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230613_20230622_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-06-20_168",
+          "date": "2023-06-20",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230620_20230629_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-06-21_167",
+          "date": "2023-06-21",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230621_20230623_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-06-28_168",
+          "date": "2023-06-28",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230628_20230630_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-06-29_167",
+          "date": "2023-06-29",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230629_20230711_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-07-06_168",
+          "date": "2023-07-06",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230706_20230717_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-07-07_167",
+          "date": "2023-07-07",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230707_20230711_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-07-14_168",
+          "date": "2023-07-14",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230714_20230716_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-07-15_167",
+          "date": "2023-07-15",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230715_20230724_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-07-22_168",
+          "date": "2023-07-22",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230722_20230803_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-07-23_167",
+          "date": "2023-07-23",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230723_20230802_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-07-30_168",
+          "date": "2023-07-30",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230730_20230802_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-07-31_167",
+          "date": "2023-07-31",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230731_20230805_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-08-07_168",
+          "date": "2023-08-07",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230807_20230812_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-08-08_167",
+          "date": "2023-08-08",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20230808_20230810_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-08-15_168",
+          "date": "2023-08-15",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230815_20230817_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-08-16_167",
+          "date": "2023-08-16",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20230816_20230819_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2023-08-23_168",
+          "date": "2023-08-23",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20230823_20230826_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2023-08-31_168",
+          "date": "2023-08-31",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20230831_20230902_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2025-warm": {
+      "sha256": "28862a9fb2608aa209292059d01f30f62696e42cd72c6a3c3a4ee62bd57c9ee2",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_9_2025-01-01_167",
+          "date": "2025-01-01",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250101_20250102_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-01-08_168",
+          "date": "2025-01-08",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250108_20250109_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-01-17_167",
+          "date": "2025-01-17",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250117_20250122_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-01-24_168",
+          "date": "2025-01-24",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250124_20250128_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-01-25_167",
+          "date": "2025-01-25",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250125_20250130_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-02-01_168",
+          "date": "2025-02-01",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250201_20250208_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-02-02_167",
+          "date": "2025-02-02",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250202_20250203_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-02-09_168",
+          "date": "2025-02-09",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250209_20250210_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-02-18_167",
+          "date": "2025-02-18",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250218_20250219_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-02-25_168",
+          "date": "2025-02-25",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250225_20250227_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-02-26_167",
+          "date": "2025-02-26",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250226_20250304_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-03-05_168",
+          "date": "2025-03-05",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250305_20250312_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-03-06_167",
+          "date": "2025-03-06",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250306_20250308_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-03-13_168",
+          "date": "2025-03-13",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250313_20250314_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-03-14_167",
+          "date": "2025-03-14",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250314_20250325_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-03-21_168",
+          "date": "2025-03-21",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250321_20250327_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-03-22_167",
+          "date": "2025-03-22",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250322_20250323_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-03-29_168",
+          "date": "2025-03-29",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250329_20250330_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-03-30_167",
+          "date": "2025-03-30",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250330_20250401_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2025-cool": {
+      "sha256": "9c9cb50f482f647380a5be412c3e522d2af65be636406ddbfa9910be7525dfb0",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_9_2025-06-01_168",
+          "date": "2025-06-01",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250601_20250603_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-06-02_167",
+          "date": "2025-06-02",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250602_20250607_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-06-09_168",
+          "date": "2025-06-09",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250609_20250618_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-06-10_167",
+          "date": "2025-06-10",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250610_20250612_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-06-17_168",
+          "date": "2025-06-17",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250617_20250619_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-06-18_167",
+          "date": "2025-06-18",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250618_20250627_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-06-25_168",
+          "date": "2025-06-25",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250625_20250701_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-06-26_167",
+          "date": "2025-06-26",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250626_20250628_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-07-03_168",
+          "date": "2025-07-03",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250703_20250705_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-07-04_167",
+          "date": "2025-07-04",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250704_20250714_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-07-11_168",
+          "date": "2025-07-11",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250711_20250715_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-07-12_167",
+          "date": "2025-07-12",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250712_20250714_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-07-19_168",
+          "date": "2025-07-19",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250719_20250724_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-07-20_167",
+          "date": "2025-07-20",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250720_20250726_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-07-28_167",
+          "date": "2025-07-28",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250728_20250730_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-08-04_168",
+          "date": "2025-08-04",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250804_20250808_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-08-05_167",
+          "date": "2025-08-05",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250805_20250815_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-08-12_168",
+          "date": "2025-08-12",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250812_20250821_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-08-13_167",
+          "date": "2025-08-13",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250813_20250815_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-08-20_168",
+          "date": "2025-08-20",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20250820_20250822_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-08-21_167",
+          "date": "2025-08-21",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20250821_20250828_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2025-08-28_168",
+          "date": "2025-08-28",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20250828_20250903_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2025-08-29_167",
+          "date": "2025-08-29",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20250829_20250831_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2026-warm": {
+      "sha256": "a91bfd6364a73153e416df90c18c082466a00350946568e74a34248caca57f9f",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2026-01-03_168",
+          "date": "2026-01-03",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260103_20260107_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-01-04_167",
+          "date": "2026-01-04",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260104_20260107_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-01-20_167",
+          "date": "2026-01-20",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260120_20260121_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-01-27_168",
+          "date": "2026-01-27",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260127_20260128_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-01-28_167",
+          "date": "2026-01-28",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260128_20260205_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-02-04_168",
+          "date": "2026-02-04",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260204_20260217_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-02-05_167",
+          "date": "2026-02-05",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260205_20260206_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-02-12_168",
+          "date": "2026-02-12",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260212_20260213_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-02-13_167",
+          "date": "2026-02-13",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260213_20260221_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-02-20_168",
+          "date": "2026-02-20",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260220_20260227_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-02-21_167",
+          "date": "2026-02-21",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260221_20260222_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-02-28_168",
+          "date": "2026-02-28",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260228_20260301_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-03-01_167",
+          "date": "2026-03-01",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260301_20260307_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-03-08_168",
+          "date": "2026-03-08",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260308_20260314_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-03-09_167",
+          "date": "2026-03-09",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260309_20260310_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-03-16_168",
+          "date": "2026-03-16",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260316_20260317_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-03-17_167",
+          "date": "2026-03-17",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260317_20260328_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-03-25_167",
+          "date": "2026-03-25",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260325_20260326_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "2026-cool": {
+      "sha256": "f6ed73ff5d54546e17f5d40c38362397fd3c9967228cea533c3afd09c65cd22f",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_9_2026-06-04_168",
+          "date": "2026-06-04",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260604_20260605_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-06-05_167",
+          "date": "2026-06-05",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260605_20260613_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-06-12_168",
+          "date": "2026-06-12",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260612_20260618_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-06-13_167",
+          "date": "2026-06-13",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260613_20260616_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-06-20_168",
+          "date": "2026-06-20",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260620_20260623_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-06-21_167",
+          "date": "2026-06-21",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260621_20260627_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-06-28_168",
+          "date": "2026-06-28",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260628_20260707_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-06-29_167",
+          "date": "2026-06-29",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260629_20260630_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-07-06_168",
+          "date": "2026-07-06",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260706_20260707_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-07-07_167",
+          "date": "2026-07-07",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260707_20260716_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-07-14_168",
+          "date": "2026-07-14",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260714_20260722_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-07-15_167",
+          "date": "2026-07-15",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260715_20260718_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-07-22_168",
+          "date": "2026-07-22",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260722_20260723_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-07-23_167",
+          "date": "2026-07-23",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260723_20260731_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-07-30_168",
+          "date": "2026-07-30",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260730_20260811_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-07-31_167",
+          "date": "2026-07-31",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260731_20260801_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-08-07_168",
+          "date": "2026-08-07",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260807_20260808_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-08-08_167",
+          "date": "2026-08-08",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260808_20260812_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-08-15_168",
+          "date": "2026-08-15",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260815_20260823_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-08-16_167",
+          "date": "2026-08-16",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20260816_20260817_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2026-08-23_168",
+          "date": "2026-08-23",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20260823_20260824_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-08-24_167",
+          "date": "2026-08-24",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20260824_20260903_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2026-08-31_168",
+          "date": "2026-08-31",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20260831_20260911_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    }
+  },
+  "suhi": false,
+  "model_trained": false,
+  "inputs": {
+    "results/qa_manifest_2025.json": "94349038a1735c960091607ebeaf598227ada780a5a31bdb3f6d10c82d1e83d0",
+    "docs/intraurban-protocol.md": "244cddfbb29b7e0ec32011c60b365174ef02cd1c7f30b7046a2c731f1e2f02a7",
+    "results/stage11b_design/design.json": "ee76b31b79e9c7f6a630d75dbc597aef368c352e99c16acac4a6a1e0d7df2604",
+    "results/qa_aligned_2025.npz": "8357e27c0193c2e898493ca16c40198ed359232fd6dec8e25a6468bd6ab7d295",
+    "results/rural_aligned_2025.npz": "6f8221a5eda3574032fca386720794fb1fef4746a552317208449795883912cb"
+  },
+  "outputs": {
+    "building_evidence.csv": "339268c1edfeb11c43abe1419013b3bd08d42163ae95317ac1b4aff0a1156d66",
+    "composition.csv": "3f40e63a95b78c74a385dd1f46af860f2765110ab4b672a67c740c5eee673cc2",
+    "contrasts.csv": "818060db6997b8fb51d0129445b3861b9d7106241aa692c0e2fa30d650c3150f",
+    "coverage.csv": "18c9320c7c799992fd38f14b46da74efb314c9b401ef309dfd7abc1d9588fda7",
+    "robustness.csv": "f833044b75bf2c9291098d6e7947e31f25f5323e1b34a3897df080cfa485b564",
+    "strata.csv": "d795c6385ff314f942c53e367932c2ff4a157aa03393e6f535dad5bc0c9ff0d5"
+  }
+}
