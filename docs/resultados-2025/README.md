@@ -20,6 +20,14 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Validação da expansão rural · Etapa 10B
+
+[Relatório de decisão](stage10b/relatorio_referencias_externas.md) · [Mapa](stage10b/expanded_review_map.png) · [Blocos](stage10b/expanded_block_review.csv) · [Suporte por época](stage10b/expanded_paired_support.csv) · [Contribuição dos agrupamentos](stage10b/cluster_support_2025.csv) · [Métodos](../expanded-validation.md)
+
+Apenas KaTembe apresentou correspondência sob os critérios estritos. Os sete blocos somam 2,66 km². Quatro blocos contíguos da faixa de 30–50 km concentram 170 das 266 células. As 96 restantes não atingem o mínimo rural de 100. O piloto fresco de 2025 depende da inclusão da área distante. A referência continua por aprovar.
+
+Para verificar estes produtos na raiz do repositório, execute `python -m pipeline.expanded_review docs/resultados-2025/stage10b`. Os hashes dos resultados usam os bytes originais. A reprodução integral requer os dados locais descritos nos métodos.
+
 A prospecção de 2 a 50 km identificou 1 140,47 km² de células distintas na união dos
 sectores e cenários. A validação histórica e a comparação ambiental da área
 expandida integram a etapa 10B.

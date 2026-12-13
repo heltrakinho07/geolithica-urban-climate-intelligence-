@@ -1,0 +1,2 @@
+# Preserve original output bytes for SHA-256 verification.
+* -text whitespace=cr-at-eol

@@ -68,6 +68,12 @@ selection rules, output definitions and approval record.
 
 Run [09_rural_reference_redesign.ipynb](notebooks/09_rural_reference_redesign.ipynb) or `python -m pipeline.reference_redesign` after notebooks 03, 05, 06 and 07. See [the redesign methodology](docs/reference-redesign.md). The optional expanded search is `python -m pipeline.reference_expansion`. Stage 09 writes separate unapproved products under results/stage09; stage 08 stays gated.
 
+## Stage 10 — Urban targets and external references
+
+[Stage 10A](docs/urban-benchmark-audit.md) compares ten built-area targets. The [stage 10B workflow](docs/expanded-validation.md) checks the 2–50 km expansion for optical stability, environmental similarity and simultaneous QA support across six sampled years. Use the [review notebook](notebooks/10b_expanded_reference_validation.ipynb) after running the Python modules. The data checks do not authorize SUHI or full historical processing.
+
+## Other project commands
+
 Use the virtual environment's Python for each command below.
 
 - Pilot export preview. `python -m pipeline.export --year 2025 --season warm`
