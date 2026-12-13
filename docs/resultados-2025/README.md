@@ -20,6 +20,12 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Transferência espacial e estabilidade temporal · Etapa 12C
+
+[Parecer](stage12c/relatorio_12c.md) · [Protocolo](../transfer-protocol.md) · [Mapas](stage12c/maps.png) · [Diagnósticos](stage12c/diagnostics.png) · [Métricas](stage12c/scores.csv) · [GeoTIFF de 2022](stage12c/surface_2022.tif) · [GeoTIFF de 2026](stage12c/surface_2026.tif)
+
+Os modelos de KaTembe foram testados no norte sem ajuste local. A dependência espacial dos erros e a cobertura costeira incompleta limitam o uso por bairro.
+
 ## Factores ambientais e GeoAI · Etapa 12B
 
 [Parecer](stage12b/relatorio_12b.md) · [Protocolo](../drivers-protocol.md) · [Figura](stage12b/review.png) · [Pares](stage12b/matching.csv) · [Erros de teste](stage12b/scores.csv) · [TreeSHAP](stage12b/shap.csv)

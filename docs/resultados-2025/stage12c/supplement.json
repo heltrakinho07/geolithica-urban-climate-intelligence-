@@ -1,0 +1,12 @@
+{
+  "manifest": "94b9c40a419b1dcb483e9a24d5ae5db7d41f1f1ebe8e0af53140dd493f0a38a8",
+  "outputs": {
+    "maps.png": "429597682026ff7bf1aa543b978a5b1543e162c8587e9c4025d1b5bdc75d95ba",
+    "diagnostics.png": "8827cee255acdd0a9c802a2c92554eccab3a9c4eab71467b33d8f3b425e1dd14",
+    "linear_comparison.csv": "c2a702529316a0269cd909f03795e8befa78d0a7d8a1337106a188203d0e438b",
+    "persistence.csv": "75c56f83e9b32e47a60479a017cbd8d89b5a1d430fd6c0342cfc7db2bd3b9ca0"
+  },
+  "source_sha256": {
+    "pipeline/transfer_review.py": "fb6bc3982bc21c1a9b254a071157c3e27beded97c05ea61a2891a435b0a26053"
+  }
+}

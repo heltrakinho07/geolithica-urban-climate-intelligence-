@@ -24,6 +24,10 @@ relatórios científicos, tabelas, mapas, inventários e máscaras rurais provis
 Os notebooks 01–09 e os manifestos documentam como os resultados foram produzidos.
 O piloto SUHI 2025 aguarda uma referência rural utilizável e aprovação científica.
 
+**Etapa 12C** · [Transferência espacial e estabilidade temporal](docs/resultados-2025/stage12c/relatorio_12c.md) · [Mapas](docs/resultados-2025/stage12c/maps.png) · [Notebook](notebooks/12c_spatial_transfer.ipynb)
+
+Treinámos modelos em KaTembe e avaliámos 2022 e 2026 em KaTembe e no norte continental. Os erros persistem em zonas semelhantes. A avaliação é retrospectiva e limitada às células observadas.
+
 **Etapa 12B** · [Factores ambientais e viabilidade GeoAI](docs/resultados-2025/stage12b/relatorio_12b.md) · [Notebook de revisão](notebooks/12b_environmental_drivers.ipynb)
 
 Em KaTembe, os índices espectrais melhoraram a estimativa da variação térmica relativa. Faltaram pares para isolar o efeito da vegetação sob condições espectrais semelhantes. A avaliação é exploratória, com teste espacial em 2026. Para repetir os ajustes usar `requirements-drivers.txt`.

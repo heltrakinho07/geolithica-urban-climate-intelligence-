@@ -1,0 +1,607 @@
+{
+  "created_utc": "2026-12-13T20:05:05.783829+00:00",
+  "python": "3.12.10",
+  "versions": {
+    "earthengine-api": "1.7.56",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.1",
+    "shapely": "2.2.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "rasterio": "1.5.2"
+  },
+  "project": "geoprocessamento-426809",
+  "districts_asset": "projects/geoprocessamento-426809/assets/maputo_districts",
+  "source_sha256": {
+    "pipeline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pipeline/analyze.py": "7893662e5ee7e499666f0497531cf41c0851c339c7044a9a373ee004acc09798",
+    "pipeline/boundaries.py": "16caed6c8fd75f3941915ae3c48d22629b58e4f7be776a55739513cb5481eceb",
+    "pipeline/check_matching.py": "73eadb567e739b359e056f31d3b4821c860d6daa2eb06e6cdfe63f5140a93f6e",
+    "pipeline/coastal_exposure.py": "64d3b90475407b3716275c4f09a3ced04d11d6eed8558a4d3381c2f82cdeb23f",
+    "pipeline/common.py": "f7482d07b22aacda050919716e354cde274725958c9f463967311a22bbda2218",
+    "pipeline/district_stats.py": "a15362fc3d01692cad7935338307b2ec50818b950ea8c82f2ec6079bc7e9bbf4",
+    "pipeline/drivers.py": "4b889340fe18b9705efd39d9c9116753363e3de4840b3d7b40fdad26d146feed",
+    "pipeline/drivers_data.py": "5947561c0a8dd2fda70ec9223923f8b565f5c856c1a52d07ebd33a2fd9f95a5c",
+    "pipeline/drivers_figure.py": "ed95fa6cffbfdec6407cff798dce146bd10fc6d49374dc2d2ad52e5a84f30adc",
+    "pipeline/drivers_models.py": "eae0ef2f9eb28bb9b12dfbb266666ba521506138d714f84c05e39242f820b868",
+    "pipeline/drivers_pairs.py": "21a88059c61eeac4a694ca641af2ff95e94553ef0f1d21d4bfae13bf0985012f",
+    "pipeline/drivers_sensitivity.py": "d62daad5aa20addcdb9169a1644a546aa3ed0cb6713752f5d56f179920110c92",
+    "pipeline/drivers_sources.py": "ad28e5236ac00b646d451906225d73f18ae80c4723a75727f411ea598edcdc38",
+    "pipeline/environment.py": "052f24569ec1d874e8132295084b78f70196517c62c6e75ef541aaf1ba38df5f",
+    "pipeline/expanded_evidence.py": "a8e1feddd7fa726b93caea3372f7b05584297fee734264df89eb044092915d78",
+    "pipeline/expanded_native.py": "32f68e40fbd203069683f85078c4206248b4fb28c6b439c8ffc6f49cdef1f68d",
+    "pipeline/expanded_report.py": "921e2bf1d8631df07891e10dc4ae0b622d104de4bc6c9b75bd31c091dab1842c",
+    "pipeline/expanded_review.py": "d103dd1e42c7fddf6eefeea0f4c91ca212da24efc0f97ee745aad00aaf87006f",
+    "pipeline/expanded_support.py": "0734b58ce27f7a64f798a69de2f23c5c9d7d178713efe879959b9b9fce506f89",
+    "pipeline/expanded_validation.py": "6aff4f525631b718bf676470a65f7da5ec9394b9b8add2e51e2e7dfa07734f03",
+    "pipeline/experiment.py": "adeebba86788979e2b29ce45931c55ef225c2fc2467c1d3aeee5b6947fa5f2a6",
+    "pipeline/experiment_figures.py": "6e0cf4a8623cdf37b93d94ae6f7459737b817d447490e4e575c5967d78b773fa",
+    "pipeline/experiment_grid.py": "8492f34ff5408b921a2b7a1d91a5c41cda9c14951b29208a524e5198749cbbdf",
+    "pipeline/export.py": "edd2621c90adc4943966324d7243d0f502e4b1d3b671df6458e4feca72fcfd68",
+    "pipeline/ingest_maputo.py": "9d2711a73dbc8bb8833e6b5481ad291b9917796f19550525d3606e6cfbc1a630",
+    "pipeline/intraurban.py": "e633d63c81cf8b169a8076fb7b202b35e21011f1021c31289fdbddcca9d99711",
+    "pipeline/landsat.py": "d51803ae5e43c7c10bd8890fe4ded77e52e4405700566eff7d489edb00ccbcec",
+    "pipeline/matching_attrition.py": "9b68f6ca5e48b524a32845a85833135336bf2249777c443e1ad39785b61c892f",
+    "pipeline/matching_ceiling.py": "034e072fac31997f4e1ae0fe7466a7d13eeb59cb424172312593821d4d0acb04",
+    "pipeline/matching_domain.py": "69b122a3d18bb8d67f27223766626db7208c0f46837626fa3fb8b087e8319d9a",
+    "pipeline/matching_evaluation.py": "f7612349536eaf3221e992a55c808b617dd1dbd287e5c113edf70f0c59089eb2",
+    "pipeline/matching_freeze.py": "1d3d5f4063440ab07dabcd63d64dca6dae33d0f91e63597a06af8abf2fbffc0d",
+    "pipeline/matching_holdout.py": "24aa965c6607a5561e2833001a81cf1448d0e9818e8ba7fc2182507e52c4cbd8",
+    "pipeline/matching_optical.py": "20a8d628f463d6b9172fe7a1f57b911d794a248f7177863b3ec38180cb78c831",
+    "pipeline/matching_pairs.py": "6a8646971ad304dd3ecef7271b6965dc2059e38e74816f7ef66843086f80df1b",
+    "pipeline/matching_sources.py": "ed8e0c2ee41bf0a9cf76bdd6d0fddefb33f4f67f7117c3a824e8cbe44fac0250",
+    "pipeline/model.py": "1534392c7416bc337602557bf5eb6de990c2b638e681444a5fbfe0c5c1009393",
+    "pipeline/publish.py": "03ab80ed83fe9395e92095d7a6ff0f688d6f4b02bf7e083002d736511d6f034c",
+    "pipeline/qa_sensitivity.py": "078c271920d55b9313ac9cf7ed6f937b9b68a5f36ee6ccd7813385631a94f9eb",
+    "pipeline/reference_evidence.py": "2fa2095660955c5e2d6c98aa7b9ae2f9d8218c56f6cd3ffa4df695f6e3b58b05",
+    "pipeline/reference_expansion.py": "cfca006d3bfcaeab805934b6d3f3a9cc74de6cc2db0a2f7a6d46d4e67f676da1",
+    "pipeline/reference_imagery.py": "9dfb5d2528d90fe95651197c87222274e7100a8885beb5ff1f6718c119f28c73",
+    "pipeline/reference_redesign.py": "1c8b3b10db6e0d31ae66310eb29cea1ea48fe70a1ecde0d66b546f02cc4788e6",
+    "pipeline/reference_stress.py": "9bdaa5877ac45cfe779a5d30c9e8421dabad2358fd3e228935cdaa273662c0f5",
+    "pipeline/reference_validation.py": "87604da095e8d378d3f05af4e87a211d55ca9413fb24f212d591e1b45925d30e",
+    "pipeline/rural_reference.py": "cb64970ef84df174ad6c98ebead81d43f9cc1986f62662794aa4d6a541329b1c",
+    "pipeline/scientific_audit.py": "717da46a88cd9764f557cd1e0b778a586a7102316aecadeaf9d465a9949d2d80",
+    "pipeline/seasonal.py": "32e7a867fb5bfa31733e9bdca633ef6dc2ea547cae2c75ab494c4c665c027e0d",
+    "pipeline/study.py": "ce81e23388a8e9bb0eb09276639b12e7d652bb6ca976be1f9e930617b58acd15",
+    "pipeline/suhi_pilot.py": "e3c5cd90dad6a89d9004be9f923e3bfa5d02b96a835b9f697b49c1a40ce41abc",
+    "pipeline/temporal_validation.py": "805646912dcfb97cce8d1a3d6ed943cfc377d79ef93ea28ec6fdd4e09b616223",
+    "pipeline/thermal_passages.py": "8f7f7e3c01d3e39c8c603bb7431da0c2a735123bc9536b2b7295522c972b14a4",
+    "pipeline/transfer.py": "cc4125b2e9359999ecd5d0e3c8f9bb0820f3fe5681eba4847a4c0c4fa5c99ac9",
+    "pipeline/transfer_models.py": "ca1a55909cef71df218abf064f0f2845114982cb1f3c18912cf7238ebfbe020e",
+    "pipeline/transfer_sources.py": "b8f7700ee0ca84a467c804c7a5736ea0c50c6210e8cb7885cd896acbe817e3a1",
+    "pipeline/transfer_spatial.py": "d6fbc1a9ff0f638fc5332548b3b7a89bf3ddc48025456570bd0eed41529a659c",
+    "pipeline/urban_benchmark_audit.py": "ed4026d210ec3cebd49c3c97ff6f5a56f67ccde4f1579988902895b255539ec7",
+    "pipeline/urban_checks.py": "c061ecb40cd247ebd68492c603ea4494adfe29c138db2ff0fe9adf0c99d11493",
+    "pipeline/urban_contrasts.py": "a3b6c405c40cdf09c54d021d17c7a2b6d71ec5fd5b420c8893df4be3e5fc13ef",
+    "pipeline/urban_review.py": "84d118830143071d80edc623c13e6e6b0fb6fedae4eb4aa703fd45d7f1f3716d",
+    "pipeline/urban_sample.py": "f4f961f62dbdf3d98e793b11680cc8e595c22980c07a5542e00c2e1b0ad5c2d5",
+    "pipeline/urban_sources.py": "5d1f455ec3106952b83fed2d46de1d28c32861ed42cc18e9fe70910df8f2e2ae",
+    "pipeline/validation_grid.py": "a7b8c0ef104b6ea4c67deb0c9f299bf2d84ceb36e59e8fa8443cfd71a879d17b"
+  },
+  "suhi": false,
+  "operational": false,
+  "seed": 12027,
+  "training": [
+    2023,
+    2025
+  ],
+  "previous_test": 2026,
+  "retrospective_test": 2022,
+  "new_archive": {
+    "thermal": {
+      "sha256": "87ce6dbd84e388294102196866afe1e554acd51c1a33ae3f7729e3f0b8f79753",
+      "passes": [
+        {
+          "pass_id": "LANDSAT_8_2022-06-01_168",
+          "date": "2022-06-01",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20220601_20220609_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-06-02_167",
+          "date": "2022-06-02",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20220602_20230414_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-06-09_168",
+          "date": "2022-06-09",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20220609_20230413_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-06-10_167",
+          "date": "2022-06-10",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20220610_20220616_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-06-17_168",
+          "date": "2022-06-17",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20220617_20220629_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-06-18_167",
+          "date": "2022-06-18",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20220618_20230411_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-06-25_168",
+          "date": "2022-06-25",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20220625_20230409_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-06-26_167",
+          "date": "2022-06-26",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20220626_20220706_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-07-03_168",
+          "date": "2022-07-03",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20220703_20220708_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-07-04_167",
+          "date": "2022-07-04",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20220704_20230408_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-07-11_168",
+          "date": "2022-07-11",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20220711_20230407_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-07-12_167",
+          "date": "2022-07-12",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20220712_20220722_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-07-19_168",
+          "date": "2022-07-19",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20220719_20220726_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-07-20_167",
+          "date": "2022-07-20",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20220720_20230406_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-07-27_168",
+          "date": "2022-07-27",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20220727_20230406_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-07-28_167",
+          "date": "2022-07-28",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20220728_20220802_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-08-04_168",
+          "date": "2022-08-04",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20220804_20220818_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-08-05_167",
+          "date": "2022-08-05",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20220805_20230404_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-08-13_167",
+          "date": "2022-08-13",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20220813_20220824_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-08-20_168",
+          "date": "2022-08-20",
+          "sensor": "LANDSAT_8",
+          "path": 168,
+          "scenes": [
+            "LC08_L2SP_168078_20220820_20220923_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-08-21_167",
+          "date": "2022-08-21",
+          "sensor": "LANDSAT_9",
+          "path": 167,
+          "scenes": [
+            "LC09_L2SP_167078_20220821_20230402_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_9_2022-08-28_168",
+          "date": "2022-08-28",
+          "sensor": "LANDSAT_9",
+          "path": 168,
+          "scenes": [
+            "LC09_L2SP_168078_20220828_20230331_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        },
+        {
+          "pass_id": "LANDSAT_8_2022-08-29_167",
+          "date": "2022-08-29",
+          "sensor": "LANDSAT_8",
+          "path": 167,
+          "scenes": [
+            "LC08_L2SP_167078_20220829_20220910_02_T1"
+          ],
+          "l2sp_scenes": 1,
+          "rows": [
+            78
+          ]
+        }
+      ]
+    },
+    "s2": {
+      "source": "COPERNICUS/S2_SR_HARMONIZED",
+      "grid": {
+        "crs": "EPSG:32736",
+        "scale": 100,
+        "west": 443900,
+        "north": 7168000,
+        "width": 557,
+        "height": 820
+      },
+      "ids": [
+        "20220602T073621_20220602T075846_T36JVR",
+        "20220602T073621_20220602T075846_T36JVS",
+        "20220604T072619_20220604T075221_T36JVR",
+        "20220604T072619_20220604T075221_T36JVS",
+        "20220607T073619_20220607T080208_T36JVR",
+        "20220607T073619_20220607T080208_T36JVS",
+        "20220609T072621_20220609T075230_T36JVR",
+        "20220609T072621_20220609T075230_T36JVS",
+        "20220612T073621_20220612T080217_T36JVR",
+        "20220612T073621_20220612T080217_T36JVS",
+        "20220614T072619_20220614T075224_T36JVR",
+        "20220614T072619_20220614T075224_T36JVS",
+        "20220617T073619_20220617T080211_T36JVR",
+        "20220617T073619_20220617T080211_T36JVS",
+        "20220619T072631_20220619T075233_T36JVR",
+        "20220619T072631_20220619T075233_T36JVS",
+        "20220622T073621_20220622T080219_T36JVR",
+        "20220622T073621_20220622T080219_T36JVS",
+        "20220624T072619_20220624T075226_T36JVR",
+        "20220624T072619_20220624T075226_T36JVS",
+        "20220627T073619_20220627T080212_T36JVR",
+        "20220627T073619_20220627T080212_T36JVS",
+        "20220629T072631_20220629T075234_T36JVR",
+        "20220629T072631_20220629T075234_T36JVS",
+        "20220702T073631_20220702T080220_T36JVR",
+        "20220702T073631_20220702T080220_T36JVS",
+        "20220704T072619_20220704T075226_T36JVR",
+        "20220704T072619_20220704T075226_T36JVS",
+        "20220707T073619_20220707T080212_T36JVR",
+        "20220707T073619_20220707T080212_T36JVS",
+        "20220709T072631_20220709T075049_T36JVR",
+        "20220709T072631_20220709T075049_T36JVS",
+        "20220712T073631_20220712T080220_T36JVR",
+        "20220712T073631_20220712T080220_T36JVS",
+        "20220714T072619_20220714T074613_T36JVR",
+        "20220714T072619_20220714T074613_T36JVS",
+        "20220717T073619_20220717T080212_T36JVR",
+        "20220717T073619_20220717T080212_T36JVS",
+        "20220719T072631_20220719T075233_T36JVR",
+        "20220719T072631_20220719T075233_T36JVS",
+        "20220722T073621_20220722T080218_T36JVR",
+        "20220722T073621_20220722T080218_T36JVS",
+        "20220724T072619_20220724T075226_T36JVR",
+        "20220724T072619_20220724T075226_T36JVS",
+        "20220727T073619_20220727T080212_T36JVR",
+        "20220727T073619_20220727T080212_T36JVS",
+        "20220729T072631_20220729T075231_T36JVR",
+        "20220729T072631_20220729T075231_T36JVS",
+        "20220801T073621_20220801T080217_T36JVR",
+        "20220801T073621_20220801T080217_T36JVS",
+        "20220803T072619_20220803T075226_T36JVR",
+        "20220803T072619_20220803T075226_T36JVS",
+        "20220806T073619_20220806T080211_T36JVR",
+        "20220806T073619_20220806T080211_T36JVS",
+        "20220808T072631_20220808T075233_T36JVR",
+        "20220808T072631_20220808T075233_T36JVS",
+        "20220811T073621_20220811T075911_T36JVR",
+        "20220811T073621_20220811T075911_T36JVS",
+        "20220813T072619_20220813T075224_T36JVR",
+        "20220813T072619_20220813T075224_T36JVS",
+        "20220816T073619_20220816T080209_T36JVR",
+        "20220816T073619_20220816T080209_T36JVS",
+        "20220818T072631_20220818T075234_T36JVR",
+        "20220818T072631_20220818T075234_T36JVS",
+        "20220821T073631_20220821T080220_T36JVR",
+        "20220821T073631_20220821T080220_T36JVS",
+        "20220823T072619_20220823T074614_T36JVR",
+        "20220823T072619_20220823T074614_T36JVS",
+        "20220826T073609_20220826T080044_T36JVR",
+        "20220826T073609_20220826T080044_T36JVS",
+        "20220828T072631_20220828T075234_T36JVR",
+        "20220828T072631_20220828T075234_T36JVS",
+        "20220831T073621_20220831T080219_T36JVR",
+        "20220831T073621_20220831T080219_T36JVS"
+      ],
+      "year": 2022,
+      "source_sha": "ad28e5236ac00b646d451906225d73f18ae80c4723a75727f411ea598edcdc38",
+      "sha256": "635dfa61b7d69c0ef5ac91f03e44b3678c5ebdab9c21805ede86e2a925d760e0"
+    },
+    "dw": {
+      "source": "GOOGLE/DYNAMICWORLD/V1",
+      "grid": {
+        "crs": "EPSG:32736",
+        "scale": 100,
+        "west": 443900,
+        "north": 7168000,
+        "width": 557,
+        "height": 820
+      },
+      "ids": [
+        "20220602T073621_20220602T075846_T36JVR",
+        "20220602T073621_20220602T075846_T36JVS",
+        "20220604T072619_20220604T075221_T36JVR",
+        "20220604T072619_20220604T075221_T36JVS",
+        "20220607T073619_20220607T080208_T36JVR",
+        "20220607T073619_20220607T080208_T36JVS",
+        "20220609T072621_20220609T075230_T36JVR",
+        "20220609T072621_20220609T075230_T36JVS",
+        "20220612T073621_20220612T080217_T36JVR",
+        "20220612T073621_20220612T080217_T36JVS",
+        "20220614T072619_20220614T075224_T36JVR",
+        "20220614T072619_20220614T075224_T36JVS",
+        "20220617T073619_20220617T080211_T36JVR",
+        "20220617T073619_20220617T080211_T36JVS",
+        "20220619T072631_20220619T075233_T36JVR",
+        "20220619T072631_20220619T075233_T36JVS",
+        "20220624T072619_20220624T075226_T36JVR",
+        "20220624T072619_20220624T075226_T36JVS",
+        "20220629T072631_20220629T075234_T36JVR",
+        "20220629T072631_20220629T075234_T36JVS",
+        "20220702T073631_20220702T080220_T36JVR",
+        "20220702T073631_20220702T080220_T36JVS",
+        "20220704T072619_20220704T075226_T36JVR",
+        "20220704T072619_20220704T075226_T36JVS",
+        "20220707T073619_20220707T080212_T36JVR",
+        "20220707T073619_20220707T080212_T36JVS",
+        "20220709T072631_20220709T075049_T36JVR",
+        "20220709T072631_20220709T075049_T36JVS",
+        "20220712T073631_20220712T080220_T36JVR",
+        "20220712T073631_20220712T080220_T36JVS",
+        "20220714T072619_20220714T074613_T36JVR",
+        "20220714T072619_20220714T074613_T36JVS",
+        "20220714T072619_20220714T075731_T36JVR",
+        "20220717T073619_20220717T080212_T36JVR",
+        "20220717T073619_20220717T080212_T36JVS",
+        "20220719T072631_20220719T075233_T36JVR",
+        "20220727T073619_20220727T080212_T36JVR",
+        "20220727T073619_20220727T080212_T36JVS",
+        "20220729T072631_20220729T075231_T36JVR",
+        "20220729T072631_20220729T075231_T36JVS",
+        "20220803T072619_20220803T075226_T36JVR",
+        "20220803T072619_20220803T075226_T36JVS",
+        "20220806T073619_20220806T080211_T36JVR",
+        "20220806T073619_20220806T080211_T36JVS",
+        "20220808T072631_20220808T075233_T36JVR",
+        "20220808T072631_20220808T075233_T36JVS",
+        "20220811T073621_20220811T075911_T36JVR",
+        "20220811T073621_20220811T075911_T36JVS",
+        "20220816T073619_20220816T080209_T36JVR",
+        "20220816T073619_20220816T080209_T36JVS",
+        "20220818T072631_20220818T075234_T36JVR",
+        "20220818T072631_20220818T075234_T36JVS",
+        "20220821T073631_20220821T080220_T36JVR",
+        "20220821T073631_20220821T080220_T36JVS",
+        "20220823T072619_20220823T074614_T36JVR",
+        "20220823T072619_20220823T074614_T36JVS",
+        "20220823T072619_20220823T075732_T36JVR",
+        "20220826T073609_20220826T080044_T36JVR",
+        "20220826T073609_20220826T080044_T36JVS",
+        "20220828T072631_20220828T075234_T36JVR",
+        "20220828T072631_20220828T075234_T36JVS",
+        "20220831T073621_20220831T080219_T36JVR",
+        "20220831T073621_20220831T080219_T36JVS"
+      ],
+      "year": 2022,
+      "source_sha": "ad28e5236ac00b646d451906225d73f18ae80c4723a75727f411ea598edcdc38",
+      "sha256": "8efe7be77489f0196b8335e5d54fe175fb1f13aec8d65b99bb3851150606892f"
+    }
+  },
+  "bands": {
+    "observed": "Observed median LST (C)",
+    "estimated": "RF reconstructed median LST (C)",
+    "absolute_error_signed": "Estimated minus observed LST (C)",
+    "target": "Observed relative (C)",
+    "RF_full": "RF relative (C)",
+    "error": "Estimated minus observed relative (C)",
+    "days": "Distinct valid UTC dates"
+  },
+  "models": [
+    "zero",
+    "OLS_full",
+    "RF_full",
+    "XGB_full",
+    "OLS_ndmi",
+    "RF_ndmi",
+    "XGB_ndmi"
+  ],
+  "primary": "RF_full",
+  "inputs": {
+    "docs/transfer-protocol.md": "66ee9ac28baea0a48c8a03ba5a6d36462758d1c381c95e9f637718faa588e2a8",
+    "results/stage12b/manifest.json": "b7ffcd72caf18c6fe540d4dda67e726044106efd101fc36831977df56da2b245",
+    "results/stage12b/scores.csv": "6552297fa716459c1f1af41c41988852a15af4342bc63004d9bdfa6d8af92389",
+    "results/stage12c_cache/inventory.json": "004833651b92cfda37de9953ccbec57ea21db0f4565af69f6e74029ac3a3fa36"
+  },
+  "outputs": {
+    "calibration.csv": "ebaeb620f5dae6f014dcaa5cf0c64567f28517c47d6eabbb1866272e46e2d075",
+    "evaluated.csv.gz": "c15b9bae7fc6e9805338eea5a165230075da0ebd584d361ea4999eb08bcf71ac",
+    "intervals.csv": "c70d96f8df5b0764b07d6701014a4074666dfbda93e30ea278f88d22a8254fb4",
+    "moran.csv": "d996ff8e975d46b7c266295ba85ff5399c87260bcbbfa60f419e22661f4dffe9",
+    "partitions.csv": "07ec493c5bfac76da0fdeac17bab850ba4cdc0b5b67aac624419068a81e6c5d3",
+    "references.csv": "bbcda6c852c4ca5db623f8cad7d85b9eb3220a462f0b4f61faf535d84bfb8d40",
+    "scores.csv": "da2a26a2f54f45ab4790758d80614f3e2b3ec01bdfe4a021d2e469607e43b235",
+    "screen.csv": "64bc97b2d7d1887b0e0b052264abae36af92d91ed65e18effb990157c3ef4091",
+    "subgroups.csv": "7d61efe2311f5e222ecabae499b2da1508ef214ad8eda55dec0bbfc181eaaf9b",
+    "surface_2022.tif": "782e0847440e14cfe54046a803794e0b54d53069e2fe45d1c00556f5ed88f2a5",
+    "surface_2026.tif": "a7cf7e108d5f1b84a87bc8244190b45ebd329294ec2e753828b6744cc44eed7d",
+    "variogram.csv": "e07a0b0a035839aab8f34979adb62ebbbdc6ee22203f89e32d30944e22e3a04c"
+  }
+}
