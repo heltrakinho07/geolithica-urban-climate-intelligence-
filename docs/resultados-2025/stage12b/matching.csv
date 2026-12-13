@@ -1,0 +1,16 @@
+sector,rule,low,high,possible_pairs,pair_events,low_used,high_used,blocks,regions,dates,spatial_support,median_c,positive
+NORTH,stratum,5538,1591,668,4444,800,711,26,9,16,True,1.571007490158081,26
+NORTH,physical,5538,1591,122,568,102,103,12,6,13,True,1.729517936706543,12
+NORTH,moisture,5538,1591,15,36,6,6,1,1,6,False,1.546654224395752,1
+NORTH,soil,5538,1591,16,54,9,9,1,1,6,False,1.9448537826538086,1
+NORTH,joint,5538,1591,13,36,6,6,1,1,6,False,1.4312958717346191,1
+SOUTH,stratum,2077,2115,442,5445,494,481,24,8,19,True,1.7756613492965698,24
+SOUTH,physical,2077,2115,275,3116,264,258,16,8,19,True,1.746180534362793,16
+SOUTH,moisture,2077,2115,7,0,0,0,0,0,0,False,,0
+SOUTH,soil,2077,2115,9,0,0,0,0,0,0,False,,0
+SOUTH,joint,2077,2115,7,0,0,0,0,0,0,False,,0
+ISLAND,stratum,93,1826,10,30,10,10,1,1,3,False,4.616035461425781,1
+ISLAND,physical,93,1826,3,0,0,0,0,0,0,False,,0
+ISLAND,moisture,93,1826,0,0,0,0,0,0,0,False,,0
+ISLAND,soil,93,1826,0,0,0,0,0,0,0,False,,0
+ISLAND,joint,93,1826,0,0,0,0,0,0,0,False,,0

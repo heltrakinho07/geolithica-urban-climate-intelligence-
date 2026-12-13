@@ -1,0 +1,5 @@
+buffer,model,beats_zero,beats_base,beats_no_ndvi,screen
+1000,RF,4,4,3,True
+1000,XGB,4,4,2,True
+2000,RF,4,4,1,True
+2000,XGB,4,4,3,True

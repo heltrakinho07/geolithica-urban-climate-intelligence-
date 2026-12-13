@@ -24,6 +24,10 @@ relatórios científicos, tabelas, mapas, inventários e máscaras rurais provis
 Os notebooks 01–09 e os manifestos documentam como os resultados foram produzidos.
 O piloto SUHI 2025 aguarda uma referência rural utilizável e aprovação científica.
 
+**Etapa 12B** · [Factores ambientais e viabilidade GeoAI](docs/resultados-2025/stage12b/relatorio_12b.md) · [Notebook de revisão](notebooks/12b_environmental_drivers.ipynb)
+
+Em KaTembe, os índices espectrais melhoraram a estimativa da variação térmica relativa. Faltaram pares para isolar o efeito da vegetação sob condições espectrais semelhantes. A avaliação é exploratória, com teste espacial em 2026. Para repetir os ajustes usar `requirements-drivers.txt`.
+
 **Etapa 12A** · [Temperatura de superfície dentro de Maputo](docs/resultados-2025/stage12a/relatorio_12a.md) · [Notebook de revisão](notebooks/12a_intraurban_feasibility.ipynb)
 
 Em KaTembe, as áreas de NDVI baixo apresentaram maior temperatura de superfície na época fresca nos 24 blocos comuns a 2023, 2025 e 2026. A avaliação da classificação com rótulos independentes continua pendente. Não foi calculada SUHI.

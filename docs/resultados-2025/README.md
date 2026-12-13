@@ -20,6 +20,12 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Factores ambientais e GeoAI · Etapa 12B
+
+[Parecer](stage12b/relatorio_12b.md) · [Protocolo](../drivers-protocol.md) · [Figura](stage12b/review.png) · [Pares](stage12b/matching.csv) · [Erros de teste](stage12b/scores.csv) · [TreeSHAP](stage12b/shap.csv)
+
+A comparação de 2025 encontrou 16 blocos fisicamente comparáveis em KaTembe. O controlo adicional por NDMI e BSI eliminou o suporte necessário. A avaliação de Random Forest e XGBoost refere-se à temperatura relativa na época fresca.
+
 ## Viabilidade intraurbana · Etapa 12A
 
 [Parecer](stage12a/relatorio_12a.md) · [Protocolo](../intraurban-protocol.md) · [Mapa e contrastes](stage12a/review.png) · [Cobertura](stage12a/coverage.csv) · [Estabilidade](stage12a/robustness.csv) · [Amostra sem rótulos](stage12a/review_sample.csv)
