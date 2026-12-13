@@ -1,0 +1,4 @@
+sector,belt,land,setback,lcz,all_limits,without_broad,without_channel,without_srtm,without_copernicus,without_slope,without_river,without_ocean_side
+NORTH,428526,41841,35661,35582,46,49,49,46,46,46,46,3044
+SOUTH,419614,88770,80910,80799,4227,17017,5543,4320,4319,4316,4227,4227
+ISLAND,486350,17291,16695,16664,0,0,0,0,0,0,4217,0

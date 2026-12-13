@@ -20,6 +20,12 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Correspondência ambiental · Etapa 11B
+
+[Parecer com a decisão proposta](stage11b/relatorio_11b.md) · [Protocolo](../matching-protocol.md) · [Mapa](stage11b/feasibility.png) · [Cenários](stage11b/feasibility.csv) · [Passagens](stage11b/passages.csv) · [Disponibilidade das bandas](stage11b/native_availability.csv)
+
+A avaliação reservada de 2024 encontrou suporte ambiental e térmico em 19,90% do alvo de KaTembe na época fresca. No norte e em KaNyaka, não se obteve um conjunto fixo de candidatas. A referência externa permanece suspensa.
+
 ## Parecer científico · Etapa 11A
 
 [Revisão de KaTembe](stage11a/parecer_cientifico.md) · [Distribuição ambiental](stage11a/environmental_support.png) · [Inspecção Sentinel-2](stage11a/sentinel_review.png) · [Correspondência simultânea](stage11a/joint_support.csv)

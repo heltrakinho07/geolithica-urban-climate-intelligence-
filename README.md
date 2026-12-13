@@ -24,6 +24,10 @@ relatórios científicos, tabelas, mapas, inventários e máscaras rurais provis
 Os notebooks 01–09 e os manifestos documentam como os resultados foram produzidos.
 O piloto SUHI 2025 aguarda uma referência rural utilizável e aprovação científica.
 
+**Etapa 11B** · [Parecer sobre as referências externas](docs/resultados-2025/stage11b/relatorio_11b.md) · [Notebook de revisão](notebooks/11b_environmental_matching.ipynb)
+
+Em Junho–Agosto de 2024, 596 de 2 995 células do alvo de KaTembe tiveram dois parceiros rurais comparáveis em três datas. O limiar de 50% não foi alcançado. A recomendação é manter Maputo e avaliar a variação térmica dentro do município.
+
 ## Maputo pilot
 
 1. Run [01_study_area.ipynb](notebooks/01_study_area.ipynb) to check the district count, area, fields and boundaries of the Maputo table.
