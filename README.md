@@ -24,6 +24,10 @@ relatórios científicos, tabelas, mapas, inventários e máscaras rurais provis
 Os notebooks 01–09 e os manifestos documentam como os resultados foram produzidos.
 O piloto SUHI 2025 aguarda uma referência rural utilizável e aprovação científica.
 
+**Etapa 12E** · [Vegetação e temperatura em Maputo](docs/resultados-2025/stage12e/relatorio_12e.md) · [Artigo 06 em revisão](docs/resultados-2025/stage12e/article_06.md) · [Notebook](notebooks/12e_green_infrastructure.ipynb)
+
+A integração com GeoMoz permitiu verificar os sete distritos. Em Junho–Agosto de 2025 os locais com menor NDVI foram mais quentes em 2,23 °C nos blocos observados do norte e 1,80 °C em KaTembe. Não houve núcleos suficientes para medir o arrefecimento de parques.
+
 **Etapa 12D** · [Morfologia e regressão espacial](docs/resultados-2025/stage12d/relatorio_12d.md) · [Mapas](docs/resultados-2025/stage12d/errors.png) · [Intervalos de ganho](docs/resultados-2025/stage12d/gain.png) · [Notebook](notebooks/12d_spatial_drivers.ipynb)
 
 Em 2024, a vizinhança de 500 m reduziu o erro médio absoluto em 0,005 °C no norte e aumentou-o em 0,042 °C em KaTembe. Mantemos a regressão linear como referência experimental. A cobertura costeira no norte foi de apenas 12,0%.

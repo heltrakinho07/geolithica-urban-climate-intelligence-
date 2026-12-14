@@ -20,6 +20,10 @@ O piloto inclui a sensibilidade das máscaras Landsat e a comparação sazonal d
 | 09 · Prospecção expandida | [Inventário](stage09/expansion/expanded_candidate_inventory.csv) · [Candidatos GeoJSON](stage09/expansion/expanded_external_candidates.geojson) · [Máscaras](stage09/expansion/expanded_candidate_grid.npz) · [Manifesto](stage09/expansion/expanded_manifest.json) |
 | 10A · Auditoria urbana | [Inventário por domínio](stage10a/urban_benchmark_inventory.csv) · [Suporte por referência e sector](stage10a/urban_reference_support.csv) · [Mapa](stage10a/urban_benchmark_map.png) · [Máscaras](stage10a/urban_benchmark_masks.npz) · [Manifesto](stage10a/urban_benchmark_manifest.json) |
 
+## Infraestrutura verde e temperatura de superfície — Etapa 12E
+
+[Relatório](stage12e/relatorio_12e.md) · [Protocolo](../green-protocol.md) · [Artigo 06](stage12e/article_06.md) · [Word](stage12e/article_06.docx) · [Contrastes](stage12e/contrasts.csv) · [Cobertura e locais de verificação](stage12e/support.png) · [GeoTIFF](stage12e/review_2025.tif)
+
 ## Morfologia urbana, ambiente e regressão espacial · Etapa 12D
 
 [Relatório](stage12d/relatorio_12d.md) · [Protocolo](../spatial-drivers-protocol.md) · [Decisão](stage12d/decision.csv) · [Métricas](stage12d/scores.csv) · [Mapa de erros](stage12d/errors.png) · [Incerteza](stage12d/gain.png) · [Auditoria costeira](stage12d/subsets.csv)

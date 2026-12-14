@@ -1,0 +1,3 @@
+-r requirements.txt
+geomoz==0.1.4
+requests>=2.31,<3
